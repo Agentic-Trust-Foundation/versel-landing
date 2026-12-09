@@ -1,0 +1,972 @@
+{
+  "schemaVersion": 1,
+  "repository": "Agentic-Trust-Foundation/versel-landing",
+  "counts": {
+    "deployments": 35,
+    "ready": 33,
+    "failed": 2,
+    "sourceRecovered": 34,
+    "sourceUnavailable": 1,
+    "sourceFileCount": 91
+  },
+  "projects": [
+    {
+      "slug": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "display": "Agentic Hub × Lumen",
+      "production": "https://agentic-hub-lumen-concept.vercel.app"
+    },
+    {
+      "slug": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "display": "Agentic Hub Website / original track",
+      "production": "https://agentic-hub-website.vercel.app"
+    }
+  ],
+  "deployments": [
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_7QJtMioBdCUurGdiQkoHi5Yz7dyM",
+      "createdAt": "2026-12-08T19:48:32.840Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-lumen-concept-ja7vlbmmb-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_7QJtMioBdCUurGdiQkoHi5Yz7dyM/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_7QJtMioBdCUurGdiQkoHi5Yz7dyM",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 45246,
+          "sha": "6b632040a8f0df698967a5ff25ca60ebf196679c"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29975,
+          "sha": "06420a3d5121280e773157ff5af0c2c711c041ad"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_7kkNySQMzA1GheyDrCnmhtCuJtWo",
+      "createdAt": "2026-12-08T19:47:46.906Z",
+      "state": "READY",
+      "environment": "staging",
+      "url": "https://agentic-hub-lumen-concept-gefqne54h-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_7kkNySQMzA1GheyDrCnmhtCuJtWo/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_7kkNySQMzA1GheyDrCnmhtCuJtWo",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 45246,
+          "sha": "6b632040a8f0df698967a5ff25ca60ebf196679c"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29975,
+          "sha": "06420a3d5121280e773157ff5af0c2c711c041ad"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_49Gvnn3sjdkyLbWk4yEbtYTZypty",
+      "createdAt": "2026-12-08T12:59:31.324Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-lumen-concept-1djif2dzf-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_49Gvnn3sjdkyLbWk4yEbtYTZypty/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_49Gvnn3sjdkyLbWk4yEbtYTZypty",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 44507,
+          "sha": "15339e3faf7a3eac365a949d54f9f4fb1efd2b75"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_9iaVNc6J311Z8thtceD3qWbTQhF7",
+      "createdAt": "2026-12-08T12:59:24.326Z",
+      "state": "READY",
+      "environment": "staging",
+      "url": "https://agentic-hub-lumen-concept-kw87cadwy-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_9iaVNc6J311Z8thtceD3qWbTQhF7/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_9iaVNc6J311Z8thtceD3qWbTQhF7",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 44507,
+          "sha": "15339e3faf7a3eac365a949d54f9f4fb1efd2b75"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_4tbygoHtEdEHbS67VNa5MqJWNGNX",
+      "createdAt": "2026-12-08T12:58:03.491Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-lumen-concept-6gl8ebd95-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_4tbygoHtEdEHbS67VNa5MqJWNGNX/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_4tbygoHtEdEHbS67VNa5MqJWNGNX",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 44413,
+          "sha": "3ce974520f2e36491d7d1a86436b31db5bd624f3"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_DxZyg4TZy56CcWYx6LgJw98XFWqd",
+      "createdAt": "2026-12-08T12:57:51.268Z",
+      "state": "READY",
+      "environment": "staging",
+      "url": "https://agentic-hub-lumen-concept-e0fmkdtoj-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_DxZyg4TZy56CcWYx6LgJw98XFWqd/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_DxZyg4TZy56CcWYx6LgJw98XFWqd",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 44413,
+          "sha": "3ce974520f2e36491d7d1a86436b31db5bd624f3"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_Ga4y38QzMQJH7yLmtdVPGNkTE7Ks",
+      "createdAt": "2026-12-08T12:39:39.013Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-lumen-concept-ky1db5iwb-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_Ga4y38QzMQJH7yLmtdVPGNkTE7Ks/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_Ga4y38QzMQJH7yLmtdVPGNkTE7Ks",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 42584,
+          "sha": "df39044dfa03e1e11a49063304724e2d3e748dd4"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_BLBLmT1qJnj1nM9jM2GZrNWrss2W",
+      "createdAt": "2026-12-08T12:39:27.023Z",
+      "state": "READY",
+      "environment": "staging",
+      "url": "https://agentic-hub-lumen-concept-16zk4qaki-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_BLBLmT1qJnj1nM9jM2GZrNWrss2W/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_BLBLmT1qJnj1nM9jM2GZrNWrss2W",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 42584,
+          "sha": "df39044dfa03e1e11a49063304724e2d3e748dd4"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_9XtYvU84NGWPgex6SQTWwL8efA4V",
+      "createdAt": "2026-12-08T12:37:19.209Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-lumen-concept-ddpmedy6v-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_9XtYvU84NGWPgex6SQTWwL8efA4V/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_9XtYvU84NGWPgex6SQTWwL8efA4V",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 42447,
+          "sha": "cb31b1dbfeebd733a6012d1aeba51df37ce327db"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_8KeaxRL5DD1aKXXaiA8rAwwVLXrV",
+      "createdAt": "2026-12-08T12:37:09.228Z",
+      "state": "READY",
+      "environment": "staging",
+      "url": "https://agentic-hub-lumen-concept-hq9518cuk-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_8KeaxRL5DD1aKXXaiA8rAwwVLXrV/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_8KeaxRL5DD1aKXXaiA8rAwwVLXrV",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 42447,
+          "sha": "cb31b1dbfeebd733a6012d1aeba51df37ce327db"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29682,
+          "sha": "0157d420c2c4597061321cbc16fa3b7767b6cd4d"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_Hm6KtyCgFhYsTfpg5oUQRWYJUmy3",
+      "createdAt": "2026-12-08T12:10:08.799Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-lumen-concept-fndemjocw-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_Hm6KtyCgFhYsTfpg5oUQRWYJUmy3/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_Hm6KtyCgFhYsTfpg5oUQRWYJUmy3",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 53910,
+          "sha": "495a206a0161e9375865eaee03629546b00b5a64"
+        },
+        {
+          "path": "index.html",
+          "size": 45582,
+          "sha": "47ed533cb2b978beeda4edfdeeb8df306ceb1ca7"
+        },
+        {
+          "path": "js/main.js",
+          "size": 26896,
+          "sha": "158849ad5c76d999331186bb962414e4268968c3"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_CMd57RipJKCxSyDj85MNd8BXnDih",
+      "createdAt": "2026-12-08T12:08:11.978Z",
+      "state": "READY",
+      "environment": "staging",
+      "url": "https://agentic-hub-lumen-concept-rhj1jazuf-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_CMd57RipJKCxSyDj85MNd8BXnDih/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_CMd57RipJKCxSyDj85MNd8BXnDih",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 53910,
+          "sha": "495a206a0161e9375865eaee03629546b00b5a64"
+        },
+        {
+          "path": "index.html",
+          "size": 45582,
+          "sha": "47ed533cb2b978beeda4edfdeeb8df306ceb1ca7"
+        },
+        {
+          "path": "js/main.js",
+          "size": 26896,
+          "sha": "158849ad5c76d999331186bb962414e4268968c3"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_J3Mp2bK9XgJwSVxmC666QUWHXw3Z",
+      "createdAt": "2026-12-08T12:04:07.980Z",
+      "state": "READY",
+      "environment": "staging",
+      "url": "https://agentic-hub-lumen-concept-cpgoudmg2-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_J3Mp2bK9XgJwSVxmC666QUWHXw3Z/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_J3Mp2bK9XgJwSVxmC666QUWHXw3Z",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1102,
+          "sha": "5bdc4eb5909f8017f0e9e5115d5803b25d2dac0b"
+        },
+        {
+          "path": "css/style.css",
+          "size": 53117,
+          "sha": "53346da1dbd1258bb53043849d9c460128ebfdac"
+        },
+        {
+          "path": "index.html",
+          "size": 44148,
+          "sha": "55496b352ffefb889c58f16949ef01df31177d79"
+        },
+        {
+          "path": "js/main.js",
+          "size": 26896,
+          "sha": "7f11b7f38bf509ff19b2c8f2a5b26b9452b509a3"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-lumen-concept",
+      "projectId": "prj_QfVPVkjB1lB3nLon3dzzKt52jA53",
+      "id": "dpl_F2TYPXxtcmfjuTiUxiQc4FDBp8tU",
+      "createdAt": "2026-12-08T11:31:43.250Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-lumen-concept-rfwulpffj-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-lumen-concept/deployments/dpl_F2TYPXxtcmfjuTiUxiQc4FDBp8tU/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-lumen-concept/deployments/dpl_F2TYPXxtcmfjuTiUxiQc4FDBp8tU",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "LICENSE",
+          "size": 1101,
+          "sha": "37f4e98ceae14e29f36cb3c46389341b315ad25e"
+        },
+        {
+          "path": "css/style.css",
+          "size": 43640,
+          "sha": "60568651ffa64500b7b4d3d2eb8a085633dedefb"
+        },
+        {
+          "path": "index.html",
+          "size": 39566,
+          "sha": "8950e6d996005dc9e0cd79a30a2fbf5b14c6bc49"
+        },
+        {
+          "path": "js/main.js",
+          "size": 29639,
+          "sha": "d147b7e222b2f4837a92b7cb116dbc78aebf55ad"
+        },
+        {
+          "path": "js/scene.js",
+          "size": 25214,
+          "sha": "8f8c5314f860dcb6e4789cbe93edec211320c73d"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB",
+      "createdAt": "2026-12-08T11:14:05.910Z",
+      "state": "READY",
+      "environment": "preview",
+      "url": "https://agentic-hub-website-p0mmimiw1-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 53261,
+          "sha": "97b59c660f54919e00c238b4879796831bfd4a14"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_8T7h8Cd6MY6D1Hj4FyQsTjojvmrA",
+      "createdAt": "2026-12-08T11:01:07.745Z",
+      "state": "READY",
+      "environment": "preview",
+      "url": "https://agentic-hub-website-ix6lvsg0j-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_8T7h8Cd6MY6D1Hj4FyQsTjojvmrA/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_8T7h8Cd6MY6D1Hj4FyQsTjojvmrA",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 48180,
+          "sha": "9addc8bd610a01141d61ddff6f59e7c411f8bff2"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_DcZxt3i7BkhULmX4G6GtYK2rzmZw",
+      "createdAt": "2026-12-08T10:49:02.711Z",
+      "state": "READY",
+      "environment": "preview",
+      "url": "https://agentic-hub-website-g1oxi21x4-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_DcZxt3i7BkhULmX4G6GtYK2rzmZw/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_DcZxt3i7BkhULmX4G6GtYK2rzmZw",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 38283,
+          "sha": "5abf00ad05ca5b99ea982b05d075208c40cd134b"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_8TgUjQnuBCgG6Vdcehc9FDw55QzS",
+      "createdAt": "2026-12-08T09:54:16.273Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-d234jlg6n-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_8TgUjQnuBCgG6Vdcehc9FDw55QzS/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_8TgUjQnuBCgG6Vdcehc9FDw55QzS",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 33348,
+          "sha": "7d51ec3c34d16099f2e3f84cf700cb1a9b21b247"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_FbG8cPbNsCWiEL7gz7QhFe6KGTkN",
+      "createdAt": "2026-12-08T09:53:52.375Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-8jd030jlk-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_FbG8cPbNsCWiEL7gz7QhFe6KGTkN/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_FbG8cPbNsCWiEL7gz7QhFe6KGTkN",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 33348,
+          "sha": "7d51ec3c34d16099f2e3f84cf700cb1a9b21b247"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_8xn5omiZaNreMBBmm25i8crEhZTz",
+      "createdAt": "2026-12-08T09:52:02.060Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-cc2y7b7hm-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_8xn5omiZaNreMBBmm25i8crEhZTz/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_8xn5omiZaNreMBBmm25i8crEhZTz",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "src/index.html",
+          "size": 44333,
+          "sha": "ec369c8dad74fb11ec4541333a40d70a64f442e9"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_EiAcfK2j7YNBFmJZzCWMAazfDEpL",
+      "createdAt": "2026-12-08T09:49:23.558Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-flbxp7512-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_EiAcfK2j7YNBFmJZzCWMAazfDEpL/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_EiAcfK2j7YNBFmJZzCWMAazfDEpL",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "src/index.html",
+          "size": 44333,
+          "sha": "ec369c8dad74fb11ec4541333a40d70a64f442e9"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_4kyTZWJvfRpqRnSLXgMTFnxbogfD",
+      "createdAt": "2026-12-08T09:49:03.652Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-avrt3p9qc-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_4kyTZWJvfRpqRnSLXgMTFnxbogfD/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_4kyTZWJvfRpqRnSLXgMTFnxbogfD",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 44333,
+          "sha": "ec369c8dad74fb11ec4541333a40d70a64f442e9"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_Hq7MNKaGTd3KzreSgY7GfxeN3jRD",
+      "createdAt": "2026-12-08T09:35:15.381Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-i2co7uik8-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_Hq7MNKaGTd3KzreSgY7GfxeN3jRD/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_Hq7MNKaGTd3KzreSgY7GfxeN3jRD",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 32711,
+          "sha": "38be16f4f749f48773803a93596527844cb7eb75"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_94HGCnNv8WE3E7uWMyZabZZszZZr",
+      "createdAt": "2026-12-08T09:34:52.101Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-h1a0rowhy-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_94HGCnNv8WE3E7uWMyZabZZszZZr/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_94HGCnNv8WE3E7uWMyZabZZszZZr",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 32711,
+          "sha": "38be16f4f749f48773803a93596527844cb7eb75"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_21rDt2ZaiK3Bk9ckoSQnRZzuR7eR",
+      "createdAt": "2026-12-08T09:30:52.776Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-mef4ffjym-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_21rDt2ZaiK3Bk9ckoSQnRZzuR7eR/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_21rDt2ZaiK3Bk9ckoSQnRZzuR7eR",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 22260,
+          "sha": "5de1b5e94b7d215ac35ae6382637e272455cefda"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_AZfJr6aT41Y9AdMTS4oNRxX1JjMx",
+      "createdAt": "2026-12-08T09:30:41.866Z",
+      "state": "ERROR",
+      "environment": "production",
+      "url": "https://agentic-hub-website-4plgaj2g0-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_AZfJr6aT41Y9AdMTS4oNRxX1JjMx/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_AZfJr6aT41Y9AdMTS4oNRxX1JjMx",
+      "sourceStatus": "recovered_from_matching_vercel_file_uid",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 22260,
+          "sha": "5de1b5e94b7d215ac35ae6382637e272455cefda"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_3AxpJgboBeJHQHQzFE4cAcks6jQW",
+      "createdAt": "2026-12-08T09:30:21.208Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-1g4p2uezk-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_3AxpJgboBeJHQHQzFE4cAcks6jQW/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_3AxpJgboBeJHQHQzFE4cAcks6jQW",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 499,
+          "sha": "a1615a85395aa711ebd41a14d7ee188b3c10cd58"
+        },
+        {
+          "path": "src/index.html",
+          "size": 22260,
+          "sha": "5de1b5e94b7d215ac35ae6382637e272455cefda"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_8cLx7b6wniNbnKoKaR8LtbbYQGb3",
+      "createdAt": "2026-12-08T09:29:44.472Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-r5thfyh8j-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_8cLx7b6wniNbnKoKaR8LtbbYQGb3/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_8cLx7b6wniNbnKoKaR8LtbbYQGb3",
+      "sourceStatus": "minimal_or_redirect_source",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 499,
+          "sha": "a1615a85395aa711ebd41a14d7ee188b3c10cd58"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_7Mtwg1ubiBEcgh54gKeu4UUS6K7D",
+      "createdAt": "2026-12-08T09:29:32.056Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-6261ix9vm-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_7Mtwg1ubiBEcgh54gKeu4UUS6K7D/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_7Mtwg1ubiBEcgh54gKeu4UUS6K7D",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 22260,
+          "sha": "5de1b5e94b7d215ac35ae6382637e272455cefda"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_7QMDQjUGSF5Ln3udsJ6RVDCcXtDw",
+      "createdAt": "2026-12-08T09:29:11.701Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-670ykijrr-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_7QMDQjUGSF5Ln3udsJ6RVDCcXtDw/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_7QMDQjUGSF5Ln3udsJ6RVDCcXtDw",
+      "sourceStatus": "minimal_or_redirect_source",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 573,
+          "sha": "a17a61abd959b296eba4a9c604ca2c7061d89ded"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_AcBP4GSeBP8tSaS7JoPJq9faMrgi",
+      "createdAt": "2026-12-08T09:28:32.212Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-aq1ysaeh2-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_AcBP4GSeBP8tSaS7JoPJq9faMrgi/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_AcBP4GSeBP8tSaS7JoPJq9faMrgi",
+      "sourceStatus": "minimal_or_redirect_source",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 1506,
+          "sha": "21dba27d54f4fa2a27881b8d539f20e335b943c7"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_Az9iqycfFAvrJWfjYgKBN13xgviR",
+      "createdAt": "2026-12-08T09:17:27.616Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-6fw1binur-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_Az9iqycfFAvrJWfjYgKBN13xgviR/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_Az9iqycfFAvrJWfjYgKBN13xgviR",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "src/index.html",
+          "size": 32359,
+          "sha": "420df35e113682a877f4cf170dd85cab4dff0659"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_44HjV66irimRgkQo8asHkHj411P6",
+      "createdAt": "2026-12-08T09:01:25.791Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-at9ugwrjo-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_44HjV66irimRgkQo8asHkHj411P6/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_44HjV66irimRgkQo8asHkHj411P6",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 43055,
+          "sha": "af957f429171785ee3aca3863aaa73dd9eb50c3c"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_5RfmA6925Lso2G9YRwmsdh9aYRCL",
+      "createdAt": "2026-12-08T08:41:34.462Z",
+      "state": "READY",
+      "environment": "production",
+      "url": "https://agentic-hub-website-1w2ikagi3-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_5RfmA6925Lso2G9YRwmsdh9aYRCL/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_5RfmA6925Lso2G9YRwmsdh9aYRCL",
+      "sourceStatus": "source_saved",
+      "files": [
+        {
+          "path": "index.html",
+          "size": 22260,
+          "sha": "5de1b5e94b7d215ac35ae6382637e272455cefda"
+        }
+      ]
+    },
+    {
+      "project": "agentic-hub-website",
+      "projectId": "prj_LmmisnSxjdE23nn3l3H31BYjR28s",
+      "id": "dpl_FGi2unWN3w99fnhv1nso5A8hBez5",
+      "createdAt": "2026-12-08T08:32:38.980Z",
+      "state": "ERROR",
+      "environment": "production",
+      "url": "https://agentic-hub-website-8o0fcjw33-ardindokhts-projects.vercel.app",
+      "archivePath": "archive/agentic-hub-website/deployments/dpl_FGi2unWN3w99fnhv1nso5A8hBez5/",
+      "archiveUrl": "https://github.com/Agentic-Trust-Foundation/versel-landing/tree/main/archive/agentic-hub-website/deployments/dpl_FGi2unWN3w99fnhv1nso5A8hBez5",
+      "sourceStatus": "metadata_only_source_unavailable",
+      "files": []
+    }
+  ]
+}

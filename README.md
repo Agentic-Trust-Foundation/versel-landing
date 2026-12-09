@@ -1,27 +1,34 @@
-# Agentic Hub — Landing Page Version Archive
+# Agentic Hub — Archived Landing Page Versions
 
-این ریپازیتوری برای نگهداری **نسخه‌های مستقل و غیرقابل‌جایگزینی طراحی Agentic Hub** ایجاد شده است. هدف: هیچ نسخهٔ طراحی، انیمیشن یا منبع قابل بازیابی از دست نرود.
+این ریپازیتوری برای حفظ مستقل تمامی نسخه‌های قابل بازیابی **دو مسیر طراحی Agentic Hub** است. هر شناسهٔ deployment یک پوشهٔ ثابت دارد و هیچ نسخه‌ای جای نسخه دیگری را نمی‌گیرد.
 
-## پروژه‌های طراحی
+## دو طراحی مستقل
 
-| پروژه | Vercel | مسیر آرشیو |
+| طراحی | آخرین سایت | تاریخچه کد |
 |---|---|---|
-| Agentic Hub Website — طراحی اول / V1–V5 | [agentic-hub-website.vercel.app](https://agentic-hub-website.vercel.app) | `archive/agentic-hub-website/deployments/` |
-| Agentic Hub × Lumen — طراحی دوم | [agentic-hub-lumen-concept.vercel.app](https://agentic-hub-lumen-concept.vercel.app) | `archive/agentic-hub-lumen-concept/deployments/` |
+| A — Agentic Hub Website (طراحی اولیه، تا V5) | [Agentic Hub Website](https://agentic-hub-website.vercel.app) | [archive/agentic-hub-website](archive/agentic-hub-website/) |
+| B — Agentic Hub × Lumen (طرح مرجع اصلی با انیمیشن‌های Lumen) | [Agentic Hub × Lumen](https://agentic-hub-lumen-concept.vercel.app) | [archive/agentic-hub-lumen-concept](archive/agentic-hub-lumen-concept/) |
 
-هر استقرار Vercel با **شناسه استقرار مستقل** نگهداری می‌شود. در نتیجه نسخه‌های قبل به‌خاطر ویرایش نسخه‌های جدید overwrite نمی‌شوند.
+## وضعیت پشتیبان‌گیری
 
-## راهنمای استفاده
-- فهرست کامل زمان، وضعیت، لینک و شناسه‌ها: `archive/deployments.json` و `archive/INDEX.md`.
-- کد هر نسخه: `archive/<project>/deployments/<deployment-id>/`.
-- پروژه‌های جداگانه با هم ترکیب یا جایگزین نشده‌اند.
-- استقرارهای ناموفق با وضعیت ERROR در فهرست ثبت می‌شوند؛ تنها وقتی سورس قابل بازیابی باشد، سورس نیز ذخیره می‌شود.
-- پوشه‌های `archive/` را مانند snapshot تاریخی در نظر بگیرید، نه working branch. هر تغییر جدید باید در پوشه جدید ذخیره شود.
-- این آرشیو به‌صورت مستقل از لینک‌های Vercel قابل بازیابی است؛ ممکن است پیش‌نمایش‌های Vercel در آینده محدود یا منقضی شوند.
-- Agentic Hub × Lumen بر اساس [Lumen SaaS Landing Page Template](https://github.com/MiddleSugar7000/lumen-saas-landing-page-template) با مجوز MIT ساخته شده است؛ فایل LICENSE هر نسخه را حفظ کنید.
+- **35 رکورد استقرار** از دو پروژه Vercel، شامل **33 نسخه READY** و **2 استقرار ERROR**.
+- **34 استقرار با سورس ذخیره‌شده**، شامل یکی از استقرارهای ERROR که با UID کاملاً یکسان فایل Vercel بازیابی شده.
+- **1 استقرار ERROR با فقط اطلاعات شناسایی**: پاسخ سورس API ناقص بود و نمی‌توان آن را منبع کامل نامید.
+- **91 فایل سورس** در snapshotها نگهداری شده است (فارغ از فایل‌های metadata).
+- تاریخچه کامل: [archive/INDEX.md](archive/INDEX.md) | [archive/deployments.json](archive/deployments.json)
 
-## اصل مهم پروژه
+## نحوه بازیابی
 
-**هر نسخه باید جداگانه نگهداری شود.** هنگام تغییر محتوا، ساختار اصلی و انیمیشن‌های طراحی منتخب نباید بدون درخواست کاربر تغییر کنند.
+1. در [فهرست نسخه‌ها](archive/INDEX.md) پروژه، تاریخ و deployment موردنظر را پیدا کنید.
+2. پوشه `archive/<project>/deployments/<deployment-id>/` را باز کنید.
+3. برای Lumen پنج فایل اصلی `index.html`, `css/style.css`, `js/main.js`, `js/scene.js` و `LICENSE` به شکل مستقل محفوظ‌اند.
+4. طراحی اولیه تک‌فایلی بوده است. در بعضی deployهای تاریخی سورس زیر `src/index.html` بوده و ریشه سایت به آن redirect می‌کرده؛ همان ساختار واقعی نیز ثبت شده است.
+5. برای نسخه‌های خراب و ناموفق، `deployment.json` را بخوانید؛ وضعیت و عدم امکان بازیابی سورس به‌صراحت نوشته شده است.
 
-> این آرشیو شامل نسخه‌هایی است که در سوابق قابل بازیابی Vercel این دو پروژه پیدا شده‌اند. نسخه‌های محلی قدیمی که هرگز deploy نشده‌اند فقط با دسترسی به فایل/سورس آن‌ها قابل افزودن خواهند بود.
+**قاعده:** هیچ snapshot تاریخی را برای ویرایش نسخه جدید overwrite نکنید؛ هر deployment جدید، پوشه جدید. بکاپ‌ها وابسته به باقی‌ماندن لینک‌های Vercel نیستند.
+
+## مرجع طراحی
+
+Lumen اصلی توسط Vantle / MiddleSugar7000 و با مجوز MIT ارائه شده است: [source repository](https://github.com/MiddleSugar7000/lumen-saas-landing-page-template). حقوق و مجوز اصلی در هر snapshot Lumen حفظ شده‌اند.
+
+> این آرشیو استقرارهای قابل مشاهده و فایل‌های مرتبط با دو پروژه Vercel را در بر می‌گیرد. نسخه‌های محلی که هرگز deploy نشده‌اند نیاز به بازیابی از فایل یا مخزن اصلی دارند. این آرشیو به‌خودی‌خود انتشار آینده را به GitHub خودکار نمی‌کند.
