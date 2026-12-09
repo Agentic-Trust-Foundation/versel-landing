@@ -1,112 +1,67 @@
-# Strict template redesign — source inspection and section mapping
+# Agentic Hub × Guildhall — implementation map
 
-**Status: Phase 1 substantially inspected; Phase 2 mapping drafted; implementation blocked pending live Designer breakpoint/interaction validation.**
+**Status: implementation pass 2 committed to the isolated redesign branch; Preview pending final QA.**
 
-## Source of truth
+## Sources of truth
 
-### Design source (exclusive)
-- Cloned Webflow site: [Hossein's Marvelous Site](https://hosseins-marvelous-site-27840e.design.webflow.com/)
-- Webflow site ID: `6b18e82ec803ec9a0e582149`
-- Home page ID: `6b18e830c803ec9a0e5821a0`
-- Only one page was returned by Webflow Pages API: Home, published path `/`.
-- This is the cloned Guildhall Showcase source. Its Webflow project is inspected read-only; do not edit the template source during implementation.
+### Design source
+- Cloned Guildhall Showcase Webflow project: [Hossein's Marvelous Site](https://hosseins-marvelous-site-27840e.design.webflow.com/)
+- Webflow site: `6b18e82ec803ec9a0e582149`
+- Home page: `6b18e830c803ec9a0e5821a0`
+- Webflow Designer was active during this pass. Current page: Home, mode: Design.
+- Confirmed breakpoints: Desktop (base), Tablet (max 991px), Mobile L (max 767px), Mobile (max 479px).
+- Element tree: 4,150 nodes; 241 site-local styles; 31 uploaded assets.
+- Font assets: Switzer Light/Medium, Geist Regular/Medium, Geist Mono Medium, IBM Plex Mono Regular.
+- Design tokens: background `#110f0d`, ink `#0c0a09`, line `#292524`, strong line `#44403c`, text `#fafaf9`, muted `#a6a09b`, surface `#1c1917`, amber `#f5b544`.
+- Exact published Guildhall CSS is retained unchanged at `site/css/guildhall.css`.
+- Webflow native IX3 interaction list is empty. The published page uses page-level GSAP 3.12.5 + ScrollTrigger custom code; that original motion source and loader are reused and adapted below.
+- Page-level freeform code was read directly from Webflow. Site-level freeform code is empty; the page scripts API returned 404, but the page-level freeform source is available.
 
-### Product/content source (exclusive)
-- Canonical Agentic Hub V5: [Vercel V5 deployment](https://agentic-hub-website-p0mmimiw1-ardindokhts-projects.vercel.app/)
-- Immutable deployment: `dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB`
-- Archived exact HTML: [V5 source snapshot](https://github.com/Agentic-Trust-Foundation/versel-landing/blob/main/archive/agentic-hub-website/deployments/dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB/index.html)
-- GitHub source SHA: `97b59c660f54919e00c238b4879796831bfd4a14`
-- One-page source with 12 sections and a single inline JavaScript block. V5 must remain unchanged.
+### Product/content source
+- Canonical Agentic Hub V5 deployment: `dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB`
+- Exact archived HTML: `archive/agentic-hub-website/deployments/dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB/index.html`
+- Source SHA: `97b59c660f54919e00c238b4879796831bfd4a14`
+- Exactly 12 product sections; one Home route (`/`).
+- V5 original SVG is the only Agentic Hub illustration reused in the new site.
 
-## Phase 1 — What was actually inspected
+## Section-by-section mapping
 
-### Guildhall Webflow clone
-- One page: Home.
-- Webflow element tree: 4,150 nodes.
-- 20 section-level regions in page order: hero, works/platform strip, run workflow, seven numbered label dividers and related connect sections, step-in controls, review, themes, numbers, pricing, FAQ, closing.
-- 241 Webflow styles/classes. All retrieved style records are site-local (`isFromLibrary: false`); no component definitions were returned.
-- 1 variable collection (Base collection) with 20 tokens.
-- 31 assets (WebP, SVG, WOFF2); 6 custom font faces.
-- Page-level Webflow IX3 interaction query returned 0 interactions.
-- Site freeform head/footer code returned empty strings. Site custom-code block lookup returned 404; this does not prove there is no code in every publish/build context.
-- Designer breakpoint query could not run because the Webflow Designer MCP bridge was not active. The style API did return main and small overrides for many styles, but exact breakpoint inventory and interactive visual preview remain unverified.
+| Agentic Hub section | Guildhall layout/component | Retained V5 material and behavior |
+|---|---|---|
+| Hero / `#top` | `hero_section`, `section_frame`, `section_content`, `hero_copy`, `hero_visual` | Original brand, headline, lead, CTAs, metadata, network SVG. |
+| Protocol / `#protocol` | `works_section`, `works_frame`, `works_content`, `works_label`, `platform_item` | Protocol introduction, open-layer kicker, explanation, four protocol stages. No Guildhall customer logos are used. |
+| Why / `#why` | `section_head`, `run_steps`, `run_step` | Fragmented discovery, connective layer and coordinated action cards. |
+| Efficiency / `#efficiency` | `label_frame`, `num_head`, `num_stats`, `num_stat`, `review_cell` | 90% execution-time reduction, 60% fewer searches, ~83% combined cost/token reduction, baseline bars, caveat and both café journey paths. |
+| Ecosystem / `#ecosystem` | `connect_section`, `section_content`, `connect_cell`, `connect_visual` | Original ecosystem copy and People / AI Assistants / Hub / Businesses & Providers / Platforms & Agents diagram. |
+| Benefits / `#benefits` | `run_steps`, `run_step` | All nine original advantages. |
+| Use Cases / `#usecases` | `run_steps`, `run_step` | All twelve original domains, labels, icons and descriptions. |
+| How it works / `#how` | `run_section`, `run_stage-holder`, `run_stage`, `run_steps` | All six original stages; visual uses the original V5 network SVG, not Guildhall's fictional agent diagram. |
+| Capabilities / `#capabilities` | `connect_section`, `connect_cell`, `connect_visual`, `trace_frame`, `trace_step`, `chip_list` | All 19 entries, Foundation/Pilot/Future status, search and all four filters. |
+| Explorer / `#explorer` | `world_cell`, `world_stage`, `world_frame`, `agent_tag`, `chat_frame`, `chat_message` | All five original sample scenarios, chat responses, scenario switching and disclaimer. |
+| Trust / `#trust` | `connect_cell`, `step_visual`, `controls_panel`, `controls_row` | Four original trust principles, icons, descriptions and implementation caveat. |
+| Roadmap / `#roadmap` | `review_cell`, `trace_frame`, `trace_step` | All eight original roadmap stages, labels and descriptions. |
+| Closing / `#connect` | `closing_copy`, `closing_stage` | Original closing headline, description, CTA and V5 SVG. |
+| Footer | Guildhall `section_frame`, `section_content-stack`, `footer_top`, `footer_bottom` | Original Agentic Hub brand, footer description and copyright. |
 
-### Guildhall design tokens read from Webflow Variables
-| Token | Value |
-|---|---|
-| Background | `#110f0d` |
-| Ink | `#0c0a09` |
-| Line | `#292524` |
-| Strong line | `#44403c` |
-| Dots | `#2e2a27` |
-| Text | `#fafaf9` |
-| Text soft | `#d6d3d1` |
-| Text muted | `#a6a09b` |
-| Text dim | `#79716b` |
-| Surface | `#1c1917` |
-| Button light | `#f5f5f4` |
-| Active chip | `#e7e5e4` |
-| Accent amber | `#f5b544` |
-| Overlay | `rgba(12,10,9,0.8)` |
-| Display font | Switzer |
-| Body font | Geist |
-| Mono font | Geist Mono |
-| Secondary mono | IBM Plex Mono |
+## Guildhall-only sections intentionally not copied
 
-### Selected exact layout values from Guildhall styles
-- Body base font-size: `0.8333333333333334vw`; small override: `4vw`.
-- Nav height: `4.25em`; desktop horizontal padding `4.75em`; small horizontal padding `1em`.
-- Main content width: `64em`; small breakpoint changes to auto width and column flow.
-- Section outer horizontal padding: `2em` desktop; `1em` small.
-- Section frame uses 1px solid token line borders (top border often 0).
-- Section heading: `2.125em`, line-height `1.1765`, weight 300, letter spacing `-.02em`, Switzer; small `1.875em` and normal whitespace.
-- Body lead: Geist, 1em / 1.5; hero lead: Geist, 1.0625em / 1.5294.
-- Button: 0.875em, weight 500, radius `.5714em`, light button surface.
-- Main visual panel: `31.875em × 27.5em`; hero visual: `31.875em × 31.25em`.
-- Pricing cards are vertically separated by dotted-line backgrounds and become horizontal dividers on small screens.
+- Pricing plans: no Agentic Hub pricing source exists.
+- Theme/world selector: not a V5 product feature. Only V5's light/dark toggle remains.
+- Customer/logo strip: no customer or partner proof source exists.
+- Guildhall's fictional agent characters, personas and product claims are excluded.
 
-## Phase 2 — Section mapping (no content removal or invention)
+## Theme and interaction preservation
 
-The final implementation retains all 12 Agentic Hub V5 sections and all original copy/data/controls. Guildhall's visual primitives are reused where they are a true layout match. Guildhall-only pricing/themes/logos are not populated with invented Agentic Hub content.
+- Guildhall dark is the default.
+- V5's `#theme` control still toggles the original `body.light` state.
+- Light theme overrides Guildhall's original token variables without introducing a second design system.
+- V5 capability filters/search and all five Explorer samples remain interactive.
+- The original Guildhall GSAP/ScrollTrigger loader, section reveals, nav animation, button feedback and section motion are reused; the loader's fictional theme carousel and product copy are replaced with Agentic Hub's existing brand and footer tagline.
+- Reduced-motion preference is respected by the original template runtime.
 
-| # | Agentic Hub V5 section | Existing content/functionality to retain | Closest Guildhall layout | Adaptation / asset rule |
-|---:|---|---|---|---|
-| 1 | Hero / `#top` | Brand, hero headline, intro, primary/secondary CTA, existing decorative hub/line SVG | `hero_section` / `hero_visual` / `hero_content` | Reuse Guildhall split hero, grid frame, typography and button; keep V5 wording and existing SVG. |
-| 2 | Protocol / `#protocol` | Explanation of fragmentation and shared discovery layer | `works_section` / compact intro layout | Use the Guildhall narrow bordered content column; retain full protocol explanation. |
-| 3 | Why / `#why` | Fragmented discovery → connective layer → coordinated action | `connect_section` | Use Guildhall's left-copy/right-visual split and numbered/label framing; preserve all three stages and copy. |
-| 4 | Efficiency / `#efficiency` | 90% execution-time reduction, 60% fewer searches, ~83% lower combined cost+tokens; baseline comparison; café/espresso flow | `run_section` plus `numbers` layout primitives | Use Guildhall's run/timeline and metric presentation. Preserve the baseline direction, qualifiers and exact values; do not imply guaranteed results. |
-| 5 | Ecosystem / `#ecosystem` | Shared layer between intent and services; ecosystem role | `connect_section` | Use Guildhall's bordered split panel and diagram area; retain source text and existing SVG/diagram. |
-| 6 | Benefits / `#benefits` | Nine existing practical advantages | `desks` / repeated card or grid primitives | Map each existing benefit into the closest existing Guildhall repeated item/card layout; do not drop any of the nine. |
-| 7 | Use Cases / `#usecases` | Existing everyday use cases and categories | `world` / character-world presentation | Use Guildhall's visual panel + item/character rhythm; preserve exact V5 scenario names, descriptions and categories. |
-| 8 | How it works / `#how` | Six existing stages: Express intent; Interpret & structure; Discover participants; Compare & coordinate; Approve & act; Track & learn | `run_section` / workflow timeline | Adapt Guildhall's workflow timeline to six steps; preserve every stage and its original description. |
-| 9 | Capabilities / `#capabilities` | Capability catalogue with Foundation/Pilot/Future status, search and status filters | `desks` / list-and-detail layout | Reuse Guildhall's job-desk/list UI patterns; preserve all 19 capability entries, search, filters and maturity labels. |
-| 10 | Explorer / `#explorer` | Existing sample conversation explorer and scenario switching | `world` / character conversation panel | Reuse Guildhall's character/conversation presentation; retain all five original sample scenarios and the existing interaction logic. |
-| 11 | Trust / `#trust` | Human authority, explicit approval, visible context and control principles | `step-in` + `review` | Use Guildhall's pause/reassign/review controls layout; preserve V5's authority and approval language, not Guildhall's product actions. |
-| 12 | Roadmap / `#roadmap` + Connect / `#connect` | Roadmap stages and existing contact/closing CTA | `review` / `closing` | Map roadmap as a sequence/timeline and closing CTA as Guildhall closing panel. Retain all roadmap stages and existing contact links. |
+## Change control
 
-### Template sections with no Agentic Hub equivalent
-- Guildhall's Pricing plans: V5 has no Agentic Hub pricing plan section. Do not copy Guildhall's Starter/Team/Enterprise prices or claims.
-- Guildhall's theme/world selector: V5 has no theme-switcher feature. Do not add a Guildhall theme selector to Agentic Hub.
-- Guildhall's customer/platform logo strip: V5 has no corresponding customer-logo proof section. Do not reuse Guildhall's logos as Agentic Hub customers or integrations.
-- Any Guildhall-specific product claim, feature, pricing, quote, agent character, demo state or customer logo must not be presented as an Agentic Hub capability.
-
-## V5 content and functionality inventory
-- Exactly 12 sections listed above, one Home route (`/`).
-- Existing navigation anchors: `#protocol`, `#efficiency`, `#ecosystem`, `#capabilities`, `#usecases`, `#roadmap`, `#connect`; all links must remain functional after mapping.
-- Existing interactions in V5 source: theme toggle; responsive nav toggle; capability status filters (All/Foundation/Pilot/Future); capability text search; five scenario chips that populate the conversation explorer; mobile nav close on link selection.
-- Existing inline visuals: one SVG and CSS-generated decorative graphics. V5 source has no `<img>` elements; do not replace its inline SVG or CSS visuals with generated/stock images.
-- V5's exact single inline JS block must be preserved functionally; do not replace product logic with static mockups.
-
-## Deviations / unresolved validation gates
-1. The Webflow clone is a single Home page. No additional template pages were returned by the Pages API.
-2. Native IX3 list query returned zero records. The actual published page's runtime behavior still needs browser/Designer preview verification before implementation can claim full animation parity.
-3. Designer bridge was not active when breakpoints and live element snapshots were requested. Exact breakpoint inventory, responsive screenshots and hover/scroll animation visual states remain unverified.
-4. Webflow custom code block read returned a 404 for the site-level script block; site freeform head/footer reads were empty. Registered/applied script lists still require a successful read.
-5. The 20 Webflow section-level regions include label-divider sub-sections. They are not 20 independent product-content sections. The mapping retains the 12 V5 sections and uses Guildhall's actual visual layout patterns.
-
-## Change-control
-- V5 remains the immutable content source and must not be overwritten.
-- The cloned Guildhall site is the design source and must remain unmodified.
-- Implementation belongs in a separate project/deployment and a new archive snapshot.
-- No Agentic Hub copy, section, CTA, feature, image, price, statistic or route may be invented.
-- Do not implement until the Webflow Designer is active and the remaining responsive/runtime inspection gates are resolved.
+- No changes to the immutable V5 deployment.
+- No changes to the Webflow clone.
+- All implementation files live in `guildhall-template-redesign/site/`.
+- Preview only; Production alias remains unchanged until visual and functional approval.

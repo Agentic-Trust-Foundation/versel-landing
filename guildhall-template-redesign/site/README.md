@@ -1,11 +1,3 @@
 # Agentic Hub × Guildhall
 
-Canonical Agentic Hub V5 content adapted to the Guildhall Showcase design system.
-
-- V5 source: deployment dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB.
-- Guildhall source: published Webflow stylesheet, typography, layout primitives and responsive breakpoints.
-- Default appearance: Guildhall dark.
-- The original V5 light/dark toggle, all 12 sections, capability search and filters, five Explorer scenarios, and network SVG are retained.
-- Template-only themes, pricing, fictional characters, logos and testimonials are not carried over.
-- Motion uses GSAP and ScrollTrigger with a reduced-motion fallback.
-- This is an isolated redesign branch; the V5 deployment and Webflow clone are unchanged.
+Strict template-based implementation of canonical Agentic Hub V5 using Guildhall's original Webflow CSS, responsive layout primitives, font assets, loader and GSAP/ScrollTrigger motion. V5 content, 12 sections, navigation, capability filters/search, five Explorer samples and light/dark toggle are retained. The Guildhall clone and original V5 deployment are unchanged.
