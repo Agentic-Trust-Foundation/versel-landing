@@ -1,0 +1,16 @@
+{
+  "project": "agentic-hub-website",
+  "id": "dpl_AZfJr6aT41Y9AdMTS4oNRxX1JjMx",
+  "url": "https://agentic-hub-website-4plgaj2g0-ardindokhts-projects.vercel.app",
+  "created": "2026-12-08T09:30:41.866Z",
+  "target": "production",
+  "state": "ERROR",
+  "files": [
+    "index.html"
+  ],
+  "recovery": "SOURCE_RECOVERED_FROM_IDENTICAL_VERCEL_FILE_UID",
+  "sourceFileUid": "25f22e0020842959686b9ce9ee2379832b82e952",
+  "recoveredFromDeployment": "dpl_3AxpJgboBeJHQHQzFE4cAcks6jQW",
+  "originalDeploymentState": "ERROR",
+  "note": "Original Vercel file UID matches the additional src/index.html source file in the ready dpl_3Ax... deployment. Source content is copied without modification; error state preserved."
+}

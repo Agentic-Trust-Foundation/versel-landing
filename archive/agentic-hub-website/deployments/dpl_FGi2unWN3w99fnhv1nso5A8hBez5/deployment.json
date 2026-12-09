@@ -1,0 +1,13 @@
+{
+  "project": "agentic-hub-website",
+  "id": "dpl_FGi2unWN3w99fnhv1nso5A8hBez5",
+  "url": "https://agentic-hub-website-8o0fcjw33-ardindokhts-projects.vercel.app",
+  "created": "2026-12-08T08:32:38.980Z",
+  "target": "production",
+  "state": "ERROR",
+  "files": [],
+  "recovery": "SOURCE_UNAVAILABLE",
+  "originalSourceFilePath": "index.html",
+  "sourceFileUid": "1cad5c7db7080045aa96dbae8107e088ac51947d",
+  "note": "Deployment failed. Vercel source API response is truncated; displayed runtime error page is NOT archived as source code. File metadata retained."
+}

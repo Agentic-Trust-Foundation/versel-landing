@@ -6,7 +6,8 @@
   "target": "production",
   "state": "READY",
   "files": [
-    "index.html"
+    "index.html",
+    "src/index.html"
   ],
-  "sourceHttpPath": "index.html"
+  "note": "Root redirects to /src/index.html, both preserved."
 }
