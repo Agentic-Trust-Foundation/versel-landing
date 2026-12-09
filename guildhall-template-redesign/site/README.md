@@ -10,4 +10,4 @@ A strict template-based implementation of canonical Agentic Hub V5 using the clo
 - Template-only pricing, customer logos, fictional characters, theme selector, testimonials and product claims are excluded.
 - This is an isolated redesign branch and Vercel Preview. The original V5 deployment and Webflow clone are unchanged.
 
-Preview: https://agentic-hub-website-i57intsr7-ardindokhts-projects.vercel.app
+Preview: open the newest `guildhall-template-redesign` deployment in the [Vercel project dashboard](https://vercel.com/ardindokhts-projects/agentic-hub-website).

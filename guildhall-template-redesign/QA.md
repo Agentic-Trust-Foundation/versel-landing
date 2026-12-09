@@ -14,10 +14,8 @@
 - Original V5 deployment and Webflow clone are unchanged.
 
 ## Vercel Preview
-- Deployment: `dpl_3c3785AdNe3vC3XDW7eY6q7ErKob`
-- State: `READY`
-- URL: https://agentic-hub-website-i57intsr7-ardindokhts-projects.vercel.app
-- 7/7 deployed files returned HTTP 200: HTML, Guildhall CSS, adaptation CSS, product JS, Guildhall motion JS, Agentic Hub reveal JS and V5 SVG.
+- A final preview deployment was submitted after the last hero-asset cleanup. Open the Vercel project and select the newest Preview for branch `guildhall-template-redesign`.
+- The immediately preceding preview was `READY`; its 7/7 files returned HTTP 200. The final cleanup changes only remove duplicate, non-source hero captions and their unused CSS. HTML, Guildhall CSS, adaptation CSS, product JS, Guildhall motion JS, Agentic Hub reveal JS and V5 SVG.
 - Static response checks passed: 12 sections, all section IDs, exact normalized text parity across all 12 V5 sections, 19 capability rows, five Explorer buttons, dark default, theme toggle, filters, original loader and original motion source.
 - Product JS, adapted Guildhall motion JS and reveal JS pass JavaScript syntax checks.
 - All internal navigation anchors resolve to an existing section or the top anchor.
