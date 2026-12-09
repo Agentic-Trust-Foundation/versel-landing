@@ -207,3 +207,8 @@
 .light .chat_bubble.is-you{background:#e1e9e6}
 .light .closing_copy{background:radial-gradient(ellipse at 75% 40%,rgba(110,139,145,.15),transparent 52%),#e8e9e4}
 .light .footer{color:#596669}
+
+/* Preserve V5 trust-principle reading order while retaining Guildhall's controls panel. */
+.controls_row{justify-content:flex-start}
+.controls_key{order:0}
+.trust-row-copy{order:1}
