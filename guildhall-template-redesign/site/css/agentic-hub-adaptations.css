@@ -161,3 +161,22 @@
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
   
+
+/* Final integration fixes: preserve V5 interactions after dynamic updates. */
+.nav_brand .mark,.footer .mark{width:2.25em;height:2.25em;min-width:2.25em;border:1px solid var(--guildhall--line-strong);display:grid;place-items:center;position:relative;font:500 1em var(--guildhall--font-display);color:var(--guildhall--text);letter-spacing:-.06em}
+.nav_brand .mark span,.footer .mark span{font-size:.52em;position:absolute;right:.18em;bottom:.02em;color:var(--guildhall--amber)}
+.footer .brand{display:inline-flex;align-items:center;gap:.65em;font:500 .8em/1.3 var(--guildhall--font-mono);letter-spacing:.12em;color:var(--guildhall--text);text-decoration:none}
+.metric-bar-fill{width:var(--bar);max-width:100%}
+.compare.price_plans{display:block}
+.trust.controls_row{display:block}
+.trust.controls_row b{margin-left:.45em}
+.trust.controls_row p{margin:.4em 0 0}
+.bubble{display:block;margin:.5em 0;padding:.85em 1em;border:1px solid var(--guildhall--line);border-radius:.65em;background:var(--guildhall--bg);color:var(--guildhall--text);font:400 .84em/1.55 var(--guildhall--font-body)}
+.bubble.user{background:var(--guildhall--chip-active);color:var(--guildhall--ink)}
+.bubble label{display:block;margin-bottom:.3em;color:var(--guildhall--amber);font:500 .62em var(--guildhall--font-mono);letter-spacing:.06em}
+.cap[hidden]{display:none!important}
+.cta .btn.primary{display:inline-flex;align-items:center;justify-content:center;gap:.6em;margin-top:1em;padding:.8em 1.15em;background:var(--guildhall--button-light);color:var(--guildhall--ink);border:1px solid var(--guildhall--button-light);border-radius:.55em;font:500 .8em/1.4 var(--guildhall--font-body);text-decoration:none}
+.cta .btn.primary:hover{transform:translateY(-2px);opacity:.9}
+.ecosystem .flow{flex-wrap:wrap}
+@media(max-width:767px){.ecosystem .flow{flex-direction:column;align-items:stretch}.ecosystem .arrow{transform:rotate(90deg);align-self:center}.ecosystem .stack{width:100%}}
+.light .bubble.user{background:#e1e9e6;color:#171e20}
