@@ -20,6 +20,12 @@
 - 7/7 deployed files returned HTTP 200: HTML, Guildhall CSS, adaptation CSS, product JS, Guildhall motion JS, Agentic Hub reveal JS and V5 SVG.
 - Static response checks passed: 12 sections, all section IDs, 19 capability rows, five Explorer buttons, dark default, theme toggle, filters, original loader and original motion source.
 - Product JS, adapted Guildhall motion JS and reveal JS pass JavaScript syntax checks.
+- Product interaction logic was exercised with a DOM mock: theme toggle changed `body.light`; Foundation/Pilot/Future filters and search changed capability visibility; Product comparison switched the Explorer chat. This is a logic-level test, not a real browser click-through.
+
+## Original V5 / Production protection
+- The original V5 deployment remains `READY`.
+- The V5 preview URL and both project domain URLs still return the original V5 page (12 sections and original metric content); no Guildhall loader is present there.
+- No production promotion or alias change was performed.
 
 ## Remaining validation
 - Automated browser screenshot and click-through testing is not complete. The Preview URL is behind Vercel SSO, and the unauthenticated browser test was redirected to Vercel's login screen.

@@ -69,4 +69,5 @@ A normalized text-token comparison against the canonical V5 HTML passed for all 
 - All implementation files live in `guildhall-template-redesign/site/`.
 - Preview deployment: `dpl_3c3785AdNe3vC3XDW7eY6q7ErKob`.
 - Preview URL: https://agentic-hub-website-i57intsr7-ardindokhts-projects.vercel.app
-- Production promotion has not been performed.
+- The original V5 deployment remains READY, and the existing V5 project URLs still return the V5 page.
+- Production promotion and alias changes have not been performed.
