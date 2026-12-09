@@ -1,0 +1,559 @@
+<!doctype html>
+<!--
+  Lumen: free SaaS / AI landing page template (HTML, GSAP, Lenis, Three.js). MIT licensed.
+  Designed & built by Vantle, an independent design and development studio: https://vantle.studio
+  Want a custom landing page for your product? https://vantle.studio/#start
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<!-- Responsive mobile viewport configuration: enforces 1:1 initial scaling without artificial zooming -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentic Hub · A trusted service network for the agentic world</title>
+<meta name="description" content="Agentic Hub connects people, external AI agents and independent providers through source-aware discovery, trust evidence, request routing and coordinated services.">
+<meta name="theme-color" content="#07080b">
+<meta name="author" content="Agentic Trust Foundation">
+<!-- Open Graph social graph metadata: enriches link previews across messaging apps and social platforms -->
+<meta property="og:title" content="Agentic Hub · A trusted service network">
+<meta property="og:description" content="One network to discover, connect, coordinate and use real-world services.">
+<meta property="og:type" content="website">
+<!-- Scalable vector favicon encoded directly as SVG data URI for instant crisp resolution on Retina displays -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='none' stroke='%23ff6a2b' stroke-width='3'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23ff6a2b'/%3E%3C/svg%3E">
+<!-- Preconnect hints establish early socket, DNS, and TLS handshakes to font content delivery networks -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+<!-- ES Module Import Map: resolves bare specifiers for Three.js and addons directly in native browser runtimes -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+} }
+</script>
+</head>
+<body>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<!-- WAI-ARIA Landmark Header: encapsulates primary branding, navigation links, and call-to-action controls -->
+<header class="nav" id="nav">
+  <a href="#top" class="brand" aria-label="Agentic Hub home">
+    <svg class="brand-mark" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="11.5" stroke="url(#bm)" stroke-width="2.4"/><circle cx="16" cy="16" r="4.2" fill="#ff6a2b"/><defs><linearGradient id="bm" x1="4" y1="4" x2="28" y2="28"><stop stop-color="#fff"/><stop offset="1" stop-color="#ff6a2b"/></linearGradient></defs></svg>
+    Agentic Hub
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#platform">How the network works</a>
+    <a href="#features">Capabilities</a>
+    <a href="#console">Sample console</a>
+    <a href="#pricing">Business model</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+  <div class="nav-cta">
+    <a href="#faq" class="link">About Hub</a>
+    <a href="#cta" class="btn btn-primary btn-sm magnetic">Explore Hub</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" data-gl>
+  <div class="wrap hero-inner">
+    <div class="hero-copy">
+      <a href="#platform" class="launch" data-hero-fade><b>AGENTIC HUB</b> Everyday discovery, connected
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 3.5 10.5 8 6 12.5"/></svg></a>
+      <h1 class="display">Your agent can find it. <em>Now it needs to reach it.</em></h1>
+      <p class="lead" data-hero-fade>Agentic Hub connects people, external AI agents and independent providers through one layer for service discovery, source-aware information, trusted interaction and coordinated requests across digital and physical services.</p>
+      <div class="hero-ctas" data-hero-fade>
+        <a href="#cta" class="btn btn-primary btn-lg magnetic">Explore the network
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+        <a href="#console" class="btn btn-ghost btn-lg">See an everyday flow</a>
+      <div class="proof">
+        <div class="avatars">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=96&h=96&fit=crop&crop=faces" alt="">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=96&h=96&fit=crop&crop=faces" alt="">
+          <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=96&h=96&fit=crop&crop=faces" alt="">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=96&h=96&fit=crop&crop=faces" alt="">
+        </div>
+        <div>
+          <div class="stars" aria-label="Decorative network participant marks">
+            <svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.5l-4.2 2.3 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.5l-4.2 2.3 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.5l-4.2 2.3 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.5l-4.2 2.3 1-4.6L1.3 6l4.7-.5z"/></svg><svg viewBox="0 0 16 16" fill="currentColor"><path d="M8 1.2l2 4.3 4.7.5-3.5 3.2 1 4.6L8 11.5l-4.2 2.3 1-4.6L1.3 6l4.7-.5z"/></svg>
+          </div>
+          <strong>People · Agents · Providers</strong> connect through Hub
+        </div>
+      </div>
+      </div>
+    </div>
+
+    <div class="telemetry" data-hero-fade>
+      <div><span><i class="live"></i>First use case</span><b id="reqs">Local discovery</b></div>
+      <div><span>Discovery sources</span><b>Web<small>· Maps · Catalogues</small></b></div>
+      <div><span>Data freshness</span><b>Source<small>· freshness</small></b></div>
+      <div><span>Action control</span><b>User approval</b></div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"><i></i>Scroll</div>
+</section>
+
+<!-- ============ LOGOS ============ -->
+<!-- Infinite customer logo marquee: hardware-accelerated linear track animation with edge-feathering masks -->
+<section class="logos" data-gl aria-label="Service network participants">
+  <p>One network · many kinds of service providers</p>
+  <div class="marquee">
+    <div class="marquee-track">
+      <!-- set 1 -->
+      <span class="logo"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 22 20H2z"/></svg>Local businesses</span>
+      <span class="logo" style="font-weight:600;letter-spacing:-.04em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4v16M12 4v16M19 4v16"/></svg>MCP</span>
+      <span class="logo serif" style="font-size:25px">Service providers</span>
+      <span class="logo" style="letter-spacing:.12em;font-size:16px;font-weight:600"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9"/></svg>Digital services</span>
+      <span class="logo" style="font-weight:500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 15V9l4 4 4-4v6"/></svg>Human experts</span>
+      <span class="logo" style="font-weight:600;letter-spacing:-.05em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6c4 0 4 12 8 12s4-12 8-12"/><path d="M4 18c4 0 4-12 8-12s4 12 8 12" opacity=".5"/></svg>Agent platforms</span>
+      <span class="logo serif" style="font-size:24px">Local services</span>
+      <span class="logo" style="font-weight:500;letter-spacing:-.02em"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20V2z"/></svg>AI agents</span>
+      <!-- set 2 (duplicate for seamless loop) -->
+      <span class="logo" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 22 20H2z"/></svg>Local businesses</span>
+      <span class="logo" aria-hidden="true" style="font-weight:600;letter-spacing:-.04em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 4v16M12 4v16M19 4v16"/></svg>MCP</span>
+      <span class="logo serif" aria-hidden="true" style="font-size:25px">Service providers</span>
+      <span class="logo" aria-hidden="true" style="letter-spacing:.12em;font-size:16px;font-weight:600"><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="9"/></svg>Digital services</span>
+      <span class="logo" aria-hidden="true" style="font-weight:500"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><path d="M8 15V9l4 4 4-4v6"/></svg>Human experts</span>
+      <span class="logo" aria-hidden="true" style="font-weight:600;letter-spacing:-.05em"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6c4 0 4 12 8 12s4-12 8-12"/><path d="M4 18c4 0 4-12 8-12s4 12 8 12" opacity=".5"/></svg>Agent platforms</span>
+      <span class="logo serif" aria-hidden="true" style="font-size:24px">Local services</span>
+      <span class="logo" aria-hidden="true" style="font-weight:500;letter-spacing:-.02em"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20V2z"/></svg>AI agents</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATEMENT ============ -->
+<section class="statement" data-gl>
+  <div class="wrap">
+    <span class="eyebrow">Why we built Hub</span>
+    <p class="fill-text">An AI assistant can understand what a person wants. But turning that intent into a useful outcome still means searching disconnected maps, websites, catalogues and messages — then figuring out <em>what is current, who provides the service, and how to ask</em>. Hub is designed to connect those steps in one traceable service network.</p>
+    <div class="statement-foot">
+      <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=96&h=96&fit=crop&crop=faces" alt="">
+      <span><b style="color:var(--fg);font-weight:500">Agentic Hub</b><br>Product thesis</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MORPH (pinned 3D story) ============ -->
+<section class="morph" id="platform" data-gl>
+  <div class="wrap morph-inner">
+    <div class="stages">
+      <div class="stage on" data-stage="0">
+        <span class="num">01 / Start with a human request</span>
+        <h3>Your intent. <em>Clearly understood.</em></h3>
+        <p>“Find my usual shampoo nearby, : the best price.” The assistant turns a natural request into comparable details: exact item, brand, size, location, total price and how fresh the information must be.</p>
+        <div class="chips"><span class="chip"><i></i>Exact item</span><span class="chip"><i></i>500 ml</span><span class="chip"><i></i>Nearby</span><span class="chip"><i></i>Freshness-aware</span></div>
+      </div>
+      <div class="stage" data-stage="1">
+        <span class="num">02 / Discover and compare</span>
+        <h3>Many providers. <em>One discovery layer.</em></h3>
+        <p>Hub is designed to combine structured provider catalogues with permitted public-source discovery, exact filters and semantic matching. It normalizes services, offers and capabilities so agents can compare like for like, while keeping source and observation time attached.</p>
+        <div class="stat"><b>6 states</b><span>for source freshness<br>and provider confirmation</span></div>
+      </div>
+      <div class="stage" data-stage="2">
+        <span class="num">03 / Confirm before action</span>
+        <h3>Unknown? <em>Ask the provider.</em></h3>
+        <p>A listing is not proof of today’s price, inventory or opening status. If the required field is stale or unknown, the next step is a permitted provider inquiry. The response is traced; the user decides whether to proceed.</p>
+        <div class="stat"><b>User approval</b><span>before a consequential<br>commitment or payment</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hud" aria-hidden="true">
+    <span class="tag" data-hud="0" style="left:-6%;top:6%"><i style="background:var(--accent)"></i><b>REQUEST</b> usual shampoo · 500 ml</span>
+    <span class="tag" data-hud="0" style="right:-4%;bottom:6%"><i></i><b>FILTERS</b> nearby · best total price</span>
+    <span class="tag" data-hud="1" style="left:0;top:22%"><i></i><b>PROVIDER A</b> source attached</span>
+    <span class="tag" data-hud="1" style="right:2%;top:40%"><i></i><b>PROVIDER B</b> freshness checked</span>
+    <span class="tag" data-hud="1" style="left:12%;bottom:12%"><i></i><b>COMPARE</b> like for like</span>
+    <span class="tag warm" data-hud="2" style="left:2%;top:14%"><i></i><b>STATUS</b> needs confirmation</span>
+    <span class="tag" data-hud="2" style="right:0;bottom:16%"><i></i>Next step <b>user decides</b></span>
+  </div>
+  <div class="rail" aria-hidden="true"><span id="railNum">01</span><span class="rail-bar"><i id="railBar"></i></span><span>03</span></div>
+</section>
+
+<!-- ============ FEATURES / BENTO ============ -->
+<section class="features solid edge" id="features">
+  <div class="wrap">
+    <div class="sec-head split">
+      <h2 class="h2" data-split>Everything between an intent and <em>a real service.</em></h2>
+      <p class="lead" data-reveal-one>Discovery, structured catalogues, trust evidence, freshness, provider communication and coordination — without replacing the systems providers already use. The performance figures below are preliminary internal observations, not controlled benchmark results.</p>
+    </div>
+
+    <div class="bento" data-reveal>
+      <article class="cell spot s4">
+        <div class="lat">
+          <div class="panel lat-chart">
+            <div class="lat-top">
+              <div><span>Data freshness · illustrative</span><br><b id="latNum">6<small>states</small></b></div>
+              <span class="pill-ok"><i class="live"></i>Source-aware model</span>
+            </div>
+            <svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+              <defs><linearGradient id="latFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6a2b" stop-opacity=".35"/><stop offset="1" stop-color="#ff6a2b" stop-opacity="0"/></linearGradient></defs>
+              <path id="latArea" fill="url(#latFill)"/>
+              <path id="latLine" fill="none" stroke="#ff8a4f" stroke-width="2" vector-effect="non-scaling-stroke"/>
+            </svg>
+          </div>
+          <ul class="panel regions">
+            <li>Current <span>usable</span><em style="--w:22%"></em></li>
+            <li>Recently checked <span>time-bound</span><em style="--w:34%"></em></li>
+            <li>Stale <span>refresh needed</span><em style="--w:30%"></em></li>
+            <li>Unknown <span>no reliable value</span><em style="--w:26%"></em></li>
+            <li>Needs confirmation <span>ask provider</span><em style="--w:40%"></em></li>
+          </ul>
+        </div>
+        <div class="txt"><h3>Source and freshness on every result</h3><p>Observed time, last verified time, validity and refresh policy stay attached to each important field. Old data is not presented as live. The six states also include Revoked / Unavailable.</p></div>
+      </article>
+
+      <article class="cell spot s2">
+        <div class="ring-wrap"><div class="ring">
+          <svg viewBox="0 0 160 160" aria-hidden="true">
+            <circle cx="80" cy="80" r="70" fill="none" stroke="rgb(255 255 255/.07)" stroke-width="10"/>
+            <circle class="ring-arc" cx="80" cy="80" r="70" fill="none" stroke="url(#ringG)" stroke-width="10" stroke-linecap="round"/>
+            <defs><linearGradient id="ringG" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ffb487"/><stop offset="1" stop-color="#ff6a2b"/></linearGradient></defs>
+          </svg>
+          <div class="val"><div><b>Principles</b><span>multi-dimensional evidence</span></div></div>
+        </div></div>
+        <div class="txt"><h3>Trust is more than identity</h3><p>Identity, origin, data quality, endpoint health, security, terms and provider accountability remain separate pieces of evidence.</p></div>
+      </article>
+
+      <article class="cell spot s2">
+        <div class="panel router">
+          <svg viewBox="0 0 300 180" aria-hidden="true">
+            <path id="w1" class="wire" d="M76 32 C 110 32, 105 90, 128 90"/>
+            <path id="w2" class="wire" d="M76 90 L 128 90"/>
+            <path id="w3" class="wire" d="M76 148 C 110 148, 105 90, 128 90"/>
+            <path id="w4" class="wire" d="M172 90 C 195 90, 190 32, 224 32"/>
+            <path id="w5" class="wire" d="M172 90 L 224 90"/>
+            <path id="w6" class="wire" d="M172 90 C 195 90, 190 148, 224 148"/>
+            <g class="node"><rect x="10" y="20" width="66" height="24" rx="7"/><text x="43" y="36" text-anchor="middle">MCP</text></g>
+            <g class="node"><rect x="10" y="78" width="66" height="24" rx="7"/><text x="43" y="94" text-anchor="middle">REST</text></g>
+            <g class="node"><rect x="10" y="136" width="66" height="24" rx="7"/><text x="43" y="152" text-anchor="middle">A2A</text></g>
+            <g class="node hub"><rect x="128" y="70" width="44" height="40" rx="10"/><circle cx="150" cy="90" r="7" fill="none" stroke="#ff6a2b" stroke-width="2"/><circle cx="150" cy="90" r="2.5" fill="#ff6a2b"/></g>
+            <g class="node"><rect x="224" y="20" width="66" height="24" rx="7"/><text x="257" y="36" text-anchor="middle">API</text></g>
+            <g class="node"><rect x="224" y="78" width="66" height="24" rx="7"/><text x="257" y="94" text-anchor="middle">MOBILE</text></g>
+            <g class="node"><rect x="224" y="136" width="66" height="24" rx="7"/><text x="257" y="152" text-anchor="middle">HUMAN</text></g>
+            <circle r="3" fill="#ffb487"><animateMotion dur="2.4s" repeatCount="indefinite" begin="0s"><mpath href="#w1"/></animateMotion></circle>
+            <circle r="3" fill="#ffb487"><animateMotion dur="2.4s" repeatCount="indefinite" begin=".8s"><mpath href="#w2"/></animateMotion></circle>
+            <circle r="3" fill="#ffb487"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.6s"><mpath href="#w3"/></animateMotion></circle>
+            <circle r="3" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" begin=".4s"><mpath href="#w4"/></animateMotion></circle>
+            <circle r="3" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" begin="1.2s"><mpath href="#w5"/></animateMotion></circle>
+            <circle r="3" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" begin="2s"><mpath href="#w6"/></animateMotion></circle>
+          </svg>
+        </div>
+        <div class="txt"><h3>Model router</h3><p>MCP and REST are key connection paths; SDK and A2A are part of the wider architecture where supported. Provider-specific protocols remain behind adapters.</p></div>
+      </article>
+
+      <article class="cell spot s2">
+        <div class="panel code" id="codeType" aria-label="Illustrative service discovery request"></div>
+        <div class="txt"><h3>A request becomes structured intent</h3><p>Illustrative payload only — not a live command or published API contract.</p></div>
+      </article>
+
+      <article class="cell spot s2">
+        <div class="panel" style="flex:1;display:flex;flex-direction:column">
+          <div class="bars" id="bars"></div>
+          <div class="bars-meta"><span>Provider readiness · illustrative</span><b>L0 → L4</b></div>
+        </div>
+        <div class="txt"><h3>Meet providers where they are</h3><p>Offline/manual, phone-first, mobile-managed, business software and API-enabled are connection paths — not trust ratings or adoption metrics.</p></div>
+      </article>
+
+      <article class="cell spot s3">
+        <div class="leak"></div>
+        <div class="panel toggles" id="toggles">
+          <div class="tg">Public-source read <span class="sw on"></span></div>
+          <div class="tg">Provider confirmation <span class="sw on"></span></div>
+          <div class="tg">User approval for commitment <span class="sw"></span></div>
+          <div class="tg">Wallet for financial actions only <span class="sw on"></span></div>
+        </div>
+        <div class="txt"><h3>Trust does not grant permission</h3><p>Illustrative policy states only. Read, prepare, commit and financial actions carry different scopes, consent and approval requirements.</p></div>
+      </article>
+
+      <article class="cell spot s3">
+        <div class="panel budget">
+          <div class="budget-top"><b id="spend">SOURCE</b><span>provenance attached</span></div>
+          <div class="meter"><i></i><u></u></div>
+          <div class="budget-rows">
+            <div><span>Source + timestamp</span><b>Visible</b></div>
+            <div><span>Authority</span><b style="color:var(--ok)">Separate</b></div>
+          </div>
+        </div>
+        <div class="txt"><h3>Trace the request, not just the link</h3><p>Keep request state, provider response, failures and outcome evidence recoverable. Unknown outcomes should not trigger duplicate commitments.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONSOLE MOCKUP ============ -->
+<section class="console solid" id="console">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Illustrative Hub console</span>
+      <h2 class="h2" data-split>One request. <em>Every source in context.</em></h2>
+      <p class="lead" data-reveal-one>A sample discovery request, provider records, source freshness and the next permitted action — in one view. This demo uses placeholder data and does not run a live search or contact a provider.</p>
+    </div>
+
+    <div class="mock-stage">
+      <div class="mock" id="mock">
+        <div class="mock-bar"><i></i><i></i><i></i>
+          <span class="mock-url"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2"/></svg>hub.example / discovery / sample-request · SIMULATED</span>
+        </div>
+        <div class="mock-body">
+          <aside class="mock-side">
+            <div class="ws"><i></i>Agentic Hub</div>
+            <a class="act"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="5" height="5" rx="1"/><rect x="9" y="2" width="5" height="5" rx="1"/><rect x="2" y="9" width="5" height="5" rx="1"/><rect x="9" y="9" width="5" height="5" rx="1"/></svg>Overview</a>
+            <a><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2 14 5v6l-6 3-6-3V5z"/><path d="M2 5l6 3 6-3M8 8v6"/></svg>Item match</a>
+            <a><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="8" cy="8" r="6"/><path d="M2 8h12M8 2c2 2 2 10 0 12M8 2c-2 2-2 10 0 12"/></svg>Providers</a>
+            <a><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 13 6 8l3 3 5-7"/></svg>Trust evidence</a>
+            <a><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v12M4 5h6a2 2 0 0 1 0 4H6a2 2 0 0 0 0 4h6"/></svg>Activity trace</a>
+            <div class="sep"></div>
+            <small>REQUEST TYPES</small>
+            <a>Shopping</a><a>Local services</a><a>Digital services</a>
+          </aside>
+          <div class="mock-main">
+            <div class="mock-h"><h4>Find my usual shampoo <span>nearby · sample request</span></h4><div class="mock-tabs"><span>1h</span><span class="act">24h</span><span>7d</span><span>30d</span></div></div>
+            <div class="kpis">
+              <div class="kpi"><span>Requests</span><b>Same model</b><em>500 ml · sample</em></div>
+              <div class="kpi"><span>Price</span><b>Listed</b><em>Needs confirmation</em></div>
+              <div class="kpi"><span>Availability</span><b>Unknown</b><em>Ask provider</em></div>
+              <div class="kpi"><span>Next action</span><b>User-led</b><em>No order placed</em></div>
+            </div>
+            <div class="chart-card">
+              <header><b>Candidate comparison · simulated</b><div class="legend"><span><i style="background:#ff6a2b"></i>Provider-published</span><span><i style="background:#ffb487"></i>Needs confirmation</span><span><i style="background:#5b6270"></i>Unknown</span></div></header>
+              <svg id="trafficChart" viewBox="0 0 800 170" preserveAspectRatio="none" aria-hidden="true"></svg>
+            </div>
+            <div class="table">
+              <div class="tr th"><span>Candidate</span><span>Match</span><span>Source</span><span>Freshness</span><span>State</span></div>
+              <div class="tr"><span>Provider A</span><span class="st"><i></i>Review</span><span>Same item</span><span>Sample catalogue</span><span class="mono">Recently checked</span></div>
+              <div class="tr"><span>Provider B</span><span class="st warm"><i></i>Confirm</span><span>Same item</span><span>Sample offer</span><span class="mono">Unknown</span></div>
+              <div class="tr"><span>Public source</span><span class="st"><i></i>Serving</span><span>Reference</span><span>Permitted source</span><span class="mono">Observed</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="mock-fade"></div>
+      </div>
+      <div class="float f1" data-speed="1.4"><span class="ic"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg></span><div><b>Inquiry draft prepared</b><span>Provider has not been contacted in this demo</span></div></div>
+      <div class="float f2" data-speed="-1.2"><span class="ic warm"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M8 13V3M4 7l4-4 4 4"/></svg></span><div><b>User approval</b><span>No order or payment is made</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STATS ============ -->
+<section class="stats solid alt">
+  <div class="giant" aria-hidden="true" data-speed="0.6">−90%</div>
+  <div class="wrap stat-grid" data-reveal>
+    <div><b><span data-count="-90" data-dec="0">0</span><sup>%</sup></b><p>less execution time in early internal tests</p></div>
+    <div><b><span data-count="-60">0</span></b><p>fewer repeated search calls in early internal tests</p></div>
+    <div><b><span data-count="-83">0</span></b><p>lower combined cost and token use in early internal tests</p></div>
+    <div><b><span data-count="0">0</span><sup>auto</sup></b><p>automatic payments in the first discovery pilot</p></div>
+  </div>
+</section>
+
+<!-- ============ STEPS (stacking cards) ============ -->
+<section class="steps solid">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">How it works</span>
+      <h2 class="h2" data-split>From a human request to <em>a traceable service response.</em> in an afternoon.</h2>
+    </div>
+    <div class="stack">
+      <article class="stack-card">
+        <div>
+          <span class="idx">Step 01</span>
+          <h3>Express the <em>real need.</em></h3>
+          <p>The assistant captures the exact product or service, variant, location, constraints and what must be confirmed. A broad “find shampoo” becomes a comparable request with a model and size.</p>
+          <ul>
+            <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Exact item, service and filters</li>
+            <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Location, constraints and freshness needs</li>
+          </ul>
+        </div>
+        <div class="visual"><div class="dots"></div>
+          <div class="term" id="term">
+            <div class="bar"><i></i><i></i><i></i></div>
+            <div class="ln"><span class="k">intent</span> <span class="w">find_item</span> usual shampoo</div>
+            <div class="ln">→ variant <span class="g">500 ml</span> · exact product size</div>
+            <div class="ln">area: user-selected</div>
+            <div class="ln">sort: <span class="w">total price + distance</span> · comparable offers</div>
+            <div class="ln">freshness_required: <span class="g">✓</span></div>
+            <div class="ln"><span class="g">confirmation</span> : <span class="w">user_required · sample</span></div>
+          </div>
+        </div>
+      </article>
+      <article class="stack-card">
+        <div>
+          <span class="idx">Step 02</span>
+          <h3>Discover and <em>check the evidence</em> .</h3>
+          <p>Hub combines structured filters and semantic matching, deduplicates candidates, checks source, freshness, permissions and fit, then asks a provider when price, stock or opening status is unknown. The animated map is an illustrative network topology, not live provider locations.</p>
+          <ul>
+            <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Compare equivalent offers only</li>
+            <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Keep Current / Stale / Unknown distinct</li>
+          </ul>
+        </div>
+        <div class="visual mapv"><svg id="worldMap" viewBox="0 0 600 340" aria-hidden="true"></svg></div>
+      </article>
+      <article class="stack-card">
+        <div>
+          <span class="idx">Step 03</span>
+          <h3>Ask, approve and <em>follow through.</em></h3>
+          <p>The provider answers through an allowed channel. Hub records the response and its source. The user chooses whether to proceed. Financial commitment, where supported, follows a separate Wallet policy and approval path.</p>
+          <ul>
+            <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Provider response and outcome trace</li>
+            <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Human approval before commitment</li>
+          </ul>
+        </div>
+        <div class="visual obsv">
+          <div class="trace"><span>intent</span><u style="--l:0%;--w:8%"></u></div>
+          <div class="trace"><span>discover</span><u style="--l:8%;--w:6%"></u></div>
+          <div class="trace"><span>source / freshness</span><u style="--l:14%;--w:4%"></u></div>
+          <div class="trace"><span>provider inquiry</span><u class="hot" style="--l:18%;--w:30%"></u></div>
+          <div class="trace"><span>user decision</span><u class="hot" style="--l:48%;--w:44%"></u></div>
+          <div class="trace"><span>outcome record</span><u style="--l:92%;--w:8%"></u></div>
+          <div class="summary"><span>REQUEST LIFECYCLE</span><span>Source · Consent · Result <b></b></span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="voices solid alt">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Illustrative roles · not testimonials</span>
+      <h2 class="h2" data-split>Different participants. <em>One coordinated journey.</em></h2>
+    </div>
+    <div class="cols" id="cols"></div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="pricing solid" id="pricing">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Business model · hypotheses</span>
+      <h2 class="h2" data-split>Commercial models to <em>validate, not fixed prices.</em></h2>
+      <div class="toggle" id="billing" role="group" aria-label="Business model horizon">
+        <span class="knob"></span>
+        <button class="act" data-period="m" aria-pressed="true">Pilot</button>
+        <button data-period="y" aria-pressed="false">Scale <span class="save">LATER</span></button>
+      </div>
+    </div>
+    <div class="plans" data-reveal>
+      <article class="plan">
+        <h3>Provider Profile</h3>
+        <p class="desc">A low-friction way to seed the service network.</p>
+        <div class="price"><b>Base</b><small>proposed free during pilot</small></div>
+        <ul>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Basic service profile and catalogue</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Provider-controlled information</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Source and freshness visibility</li>
+        </ul>
+        <a href="#cta" class="btn btn-ghost">Pilot hypothesis</a>
+      </article>
+      <article class="plan featured">
+        <h3>Qualified Lead <span>First revenue hypothesis</span></h3>
+        <p class="desc">Pay for a real, relevant request — not a view or an unrelated message.</p>
+        <div class="price"><b data-m="Qualified lead" data-y="Outcome fee">Qualified lead</b><small>commercial model to validate</small></div>
+        <ul>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Clear definition of a qualified inquiry</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Provider acceptance recorded</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Quality and dispute rules to validate</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Transparent request and outcome trace</li>
+        </ul>
+        <a href="#cta" class="btn btn-primary magnetic">See the validation plan
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      </article>
+      <article class="plan">
+        <h3>Provider Pro</h3>
+        <p class="desc">For providers who need a deeper operational connection.</p>
+        <div class="price"><b>Partner</b></div>
+        <ul>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Sync and freshness management</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Analytics and multi-branch support</li>
+          <li><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 8.5 6.5 12 13 4.5"/></svg>Integration and support options</li>
+        </ul>
+        <a href="#cta" class="btn btn-ghost">Under validation</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq solid alt" id="faq">
+  <div class="wrap faq-grid">
+    <div class="sec-head">
+      <span class="eyebrow">Questions</span>
+      <h2 class="h2" data-split>The things people <em>should know first.</em></h2>
+      <p class="lead">A clear view of what Hub is, what exists today and what still needs proof.</p>
+    </div>
+    <div class="qas">
+      <div class="qa open"><button aria-expanded="true">What is Agentic Hub?<span class="pm"></span></button>
+        <div class="ans"><div><p>Hub is a trusted agentic service network. It is designed to help people and external AI agents discover services and providers, understand source and freshness, send permitted requests and follow outcomes across digital and physical services.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Does a provider need a website or API?<span class="pm"></span></button>
+        <div class="ans"><div><p>Not necessarily as a long-term principle. The provider-readiness model includes offline/manual, phone-first, mobile-managed, business-software and API-enabled paths. The current implementation does not yet support every offline and phone-first path as a general network capability.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Is every price, inventory or opening-hours result live?<span class="pm"></span></button>
+        <div class="ans"><div><p>No. Freshness is field-specific. Hub should distinguish Current, Recently checked, Stale, Unknown, Needs provider confirmation and Revoked / Unavailable. If the source cannot confirm today’s price or availability, the right answer is “unknown” or a request for confirmation — not a guess.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">Can an agent order or pay automatically?<span class="pm"></span></button>
+        <div class="ans"><div><p>Not in the first discovery pilot. Checkout and automatic payment are out of scope. Consequential actions require the right authority and user approval. Wallet is an optional financial layer for supported payment, reserve, settlement and refund flows; it is not required for ordinary search. EU-only, US-only or a custom list of regions, enforced : the edge before a request is routed.</p></div></div></div>
+      <div class="qa"><button aria-expanded="false">What exists today, and what is still being built?<span class="pm"></span></button>
+        <div class="ans"><div><p>A limited foundation exists: provider registry and binding, a curated/private catalogue, provider intake and review, limited Shopware product flows, destination verification, authority, routing and trace. A read-only MCP tool exposes catalogue entries. Public auto-discovery at scale, a general-purpose execution gateway and a live cross-provider local-search pilot are not yet established; Shopfee is not currently discoverable through the Hub catalogue.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="cta" id="cta" data-gl>
+  <div class="wrap cta-inner">
+    <span class="eyebrow">For providers, builders and partners</span>
+    <h2 data-split>Make every service <em>discoverable.</em></h2>
+    <p class="lead" data-reveal-one>Help shape a network where people and agents can find the right provider, understand what is confirmed and take the next step with the right permission.</p>
+    <div class="cta-ctas" data-reveal>
+      <a href="#pricing" class="btn btn-primary btn-lg magnetic">Explore the pilot direction
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></a>
+      <a href="#platform" class="btn btn-ghost btn-lg">Understand the network</a>
+    </div>
+    <small>DISCOVERY · TRUST · COORDINATION · USER CONTROL</small>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#top" class="brand"><svg class="brand-mark" viewBox="0 0 32 32" fill="none"><circle cx="16" cy="16" r="11.5" stroke="url(#bm)" stroke-width="2.4"/><circle cx="16" cy="16" r="4.2" fill="#ff6a2b"/></svg>Agentic Hub</a>
+        <p>A trusted service network for people, AI agents, providers and digital services.</p>
+        <span class="status"><i class="live"></i>Concept · validation stage</span>
+      </div>
+      <div><h5>Network</h5><ul><li><a href="#">How it works</a></li><li><a href="#">Capabilities</a></li><li><a href="#">Sample console</a></li><li><a href="#">Pilot direction</a></li></ul></div>
+      <div><h5>Developers</h5><ul><li><a href="#">MCP &amp; REST</a></li><li><a href="#">Provider adapters</a></li><li><a href="#">Request example</a></li><li><a href="#">Integration status</a></li></ul></div>
+      <div><h5>Project</h5><ul><li><a href="#">About Hub</a></li><li><a href="#">Business model</a></li><li><a href="#">Current status</a></li><li><a href="#">Next steps</a></li></ul></div>
+      <div><h5>Trust</h5><ul><li><a href="#">Trust evidence</a></li><li><a href="#">User authority</a></li><li><a href="#">Data freshness</a></li><li><a href="#">Transparency</a></li></ul></div>
+    </div>
+  </div>
+  <div class="wordmark" aria-hidden="true">agentic hub</div>
+  <div class="wrap legal"><span>© 2026 Agentic Trust Foundation · Agentic Hub is a working product name.</span><span class="credit">Template by <a href="https://vantle.studio/?utm_source=github&utm_medium=template-footer&utm_campaign=lumen" target="_blank" rel="noopener">Vantle</a> · <a href="https://vantle.studio/?utm_source=github&utm_medium=template-footer&utm_campaign=lumen#start" target="_blank" rel="noopener">Get a custom landing page</a></span></div>
+</footer>
+
+<!-- Template credit badge. Delete this block (and .promo in style.css) to remove it. -->
+<aside class="promo" id="promo" aria-label="Template credit">
+  <a href="https://vantle.studio/?utm_source=github&utm_medium=template-badge&utm_campaign=lumen#start" target="_blank" rel="noopener" class="promo-link">
+    <span class="promo-dot"></span>
+    <span class="promo-txt">Free template by <b>Vantle</b></span>
+    <span class="promo-cta">Work with us <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span>
+  </a>
+  <button class="promo-x" aria-label="Hide credit badge"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+</aside>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
+<script type="module" src="js/scene.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
