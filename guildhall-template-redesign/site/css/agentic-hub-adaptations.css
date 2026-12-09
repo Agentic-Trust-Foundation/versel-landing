@@ -8,12 +8,7 @@
     .nav_links.open{display:flex}
     .nav_burger{cursor:pointer}
     .hero_visual{background:var(--guildhall--ink)}
-    .hero_visual-img.is-hub-map{object-fit:contain;padding:1em}
-    .hub-visual-caption,.hub-visual-bottom{position:absolute;left:0;right:0;z-index:2;display:flex;justify-content:space-between;align-items:center;gap:.5em;padding:.6em 1em;color:var(--guildhall--text-muted);font:500 .625em/1.35 var(--guildhall--font-mono);letter-spacing:.06em;background:var(--guildhall--overlay)}
-    .hub-visual-caption{top:0;border-bottom:1px solid var(--guildhall--line)}
-    .hub-visual-bottom{bottom:0;border-top:1px solid var(--guildhall--line);justify-content:center;flex-wrap:wrap}
-    .hub-visual-bottom i{width:1em;height:1px;background:var(--guildhall--line-bright)}
-    .run_status{display:flex;align-items:center;gap:.6em;color:var(--guildhall--text-dim);font:500 .68em/1.4 var(--guildhall--font-mono);letter-spacing:.04em}
+    .hero_visual-img.is-hub-map{object-fit:contain;padding:1em}.run_status{display:flex;align-items:center;gap:.6em;color:var(--guildhall--text-dim);font:500 .68em/1.4 var(--guildhall--font-mono);letter-spacing:.04em}
     .status_dot,.closing_dot{width:.45em;height:.45em;flex:none;border-radius:50%;background:var(--guildhall--amber)}
     .section_content-stack{min-width:0}
     .section_head .section_lead{max-width:27em}
@@ -178,16 +173,10 @@
       .closing_heading{font-size:2.375em}
       .closing_stage{font-size:calc((92vw - 2px) / 40)}
       .footer_top{padding:2.5em 1.25em}
-      .footer_bottom{padding:1.25em}
-      .hub-visual-caption,.hub-visual-bottom{font-size:.55em;padding:.5em .75em}
-    }
+      .footer_bottom{padding:1.25em}}
     @media(max-width:479px){
       .protocol-rail{grid-template-columns:repeat(2,minmax(0,1fr))}
-      .cap-copy{grid-template-columns:1fr}
-      .hub-visual-caption{flex-direction:column;align-items:flex-start}
-      .hub-visual-bottom{gap:.35em}
-      .hub-visual-bottom i{width:.55em}
-      .closing_heading{font-size:2.1em}
+      .cap-copy{grid-template-columns:1fr}.closing_heading{font-size:2.1em}
     }
   
 
