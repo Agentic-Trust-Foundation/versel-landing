@@ -1,19 +1,27 @@
 # QA — Agentic Hub Guildhall redesign
 
-## Automated source checks
-- Canonical V5 source SHA verified.
-- Guildhall published CSS reused byte-for-byte.
+## Source and implementation checks
+- Canonical V5 source SHA verified: `97b59c660f54919e00c238b4879796831bfd4a14`.
+- Guildhall published CSS reused byte-for-byte (85,236 bytes).
 - Original Guildhall page-level GSAP/ScrollTrigger source and loader adapted from the cloned Webflow Home page.
 - All 12 original V5 section IDs retained.
-- Source text/content parity checked section-by-section; only semantic wrappers and visual classes are changed. Number values, step separators, capability statuses, Explorer labels and trust caveat order are retained.
-- 3 problem cards, 9 benefits, 12 use cases, 6 workflow steps, 19 capabilities, 5 Explorer scenarios, 4 trust principles, 8 roadmap steps, 3 metrics and 2 comparison paths are present.
-- Capability search and all four filters remain functional.
-- V5 theme toggle remains; dark Guildhall is default and V5 light palette is mapped onto Guildhall tokens.
-- Original V5 network SVG is the only Agentic Hub visual asset.
-- No Guildhall-only pricing, customer logos, fake agents, testimonials or product claims are used.
-- V5 deployment and Webflow clone are unchanged.
+- Normalized text-token comparison passed for all 12 section bodies.
+- Original V5 counts retained: 3 problem cards, 9 benefits, 12 use cases, 6 workflow steps, 19 capabilities, 5 Explorer scenarios, 4 trust principles, 8 roadmap stages, 3 metrics and 2 comparison paths.
+- Capability search and all four filters are present.
+- V5 light/dark toggle remains; dark Guildhall is default and V5's light palette is mapped onto Guildhall tokens.
+- Original V5 network SVG is the only Agentic Hub illustration.
+- Guildhall-only pricing, customer logos, fictional agent personas, testimonials and product claims are excluded.
+- Original V5 deployment and Webflow clone are unchanged.
 
-## Runtime validation
-- Pending deployment of this pass.
-- Pending authenticated browser test of desktop/mobile rendering, light/dark toggle, capability search/filters, Explorer switching, navigation, loader and scroll animations.
-- Production promotion remains blocked until visual and functional checks pass.
+## Vercel Preview
+- Deployment: `dpl_3c3785AdNe3vC3XDW7eY6q7ErKob`
+- State: `READY`
+- URL: https://agentic-hub-website-i57intsr7-ardindokhts-projects.vercel.app
+- 7/7 deployed files returned HTTP 200: HTML, Guildhall CSS, adaptation CSS, product JS, Guildhall motion JS, Agentic Hub reveal JS and V5 SVG.
+- Static response checks passed: 12 sections, all section IDs, 19 capability rows, five Explorer buttons, dark default, theme toggle, filters, original loader and original motion source.
+- Product JS, adapted Guildhall motion JS and reveal JS pass JavaScript syntax checks.
+
+## Remaining validation
+- Automated browser screenshot and click-through testing is not complete. The Preview URL is behind Vercel SSO, and the unauthenticated browser test was redirected to Vercel's login screen.
+- Please open the Preview while signed into Vercel to confirm visual rendering at desktop and mobile widths, theme toggle, search/filters, Explorer switching, mobile navigation, loader and scroll animations.
+- Production promotion remains blocked until that authenticated visual/interaction check is complete.
