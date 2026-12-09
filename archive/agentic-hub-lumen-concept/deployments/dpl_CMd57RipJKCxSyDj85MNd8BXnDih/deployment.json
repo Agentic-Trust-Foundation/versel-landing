@@ -1,0 +1,15 @@
+{
+  "project": "agentic-hub-lumen-concept",
+  "id": "dpl_CMd57RipJKCxSyDj85MNd8BXnDih",
+  "url": "https://agentic-hub-lumen-concept-rhj1jazuf-ardindokhts-projects.vercel.app",
+  "created": "2026-12-08T12:08:11.978Z",
+  "target": "staging",
+  "state": "READY",
+  "files": [
+    "index.html",
+    "css/style.css",
+    "js/main.js",
+    "js/scene.js",
+    "LICENSE"
+  ]
+}
