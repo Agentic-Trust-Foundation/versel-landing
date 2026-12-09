@@ -2,6 +2,14 @@
 
 این ریپازیتوری برای حفظ مستقل تمامی نسخه‌های قابل بازیابی **دو مسیر طراحی Agentic Hub** است. هر شناسهٔ deployment یک پوشهٔ ثابت دارد و هیچ نسخه‌ای جای نسخه دیگری را نمی‌گیرد.
 
+## نسخهٔ مبنای اصلی — Canonical V5
+
+**تنها نسخهٔ منتخب برای ادامه توسعه:** [Agentic Hub V5](https://agentic-hub-website.vercel.app) — Deployment `dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB`.
+
+سورس ثابت و قابل بازیابی: [GitHub V5 snapshot](archive/agentic-hub-website/deployments/dpl_4Es2M7afdyDPDAbyrWBpSFv6UkXB/index.html).
+
+این نسخه اکنون به دامنه اصلی Vercel وصل شده است. نسخه Lumen و سایر نسخه‌ها فقط تاریخچه/آرشیو هستند. پاک‌سازی نسخه‌های اضافی از Vercel **هنوز انجام نشده** و نیاز به اقدام مجاز در داشبورد Vercel دارد: [cleanup manifest](archive/VERCEL_CLEANUP.md).
+
 ## دو طراحی مستقل
 
 | طراحی | آخرین سایت | تاریخچه کد |
