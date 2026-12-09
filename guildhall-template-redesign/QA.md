@@ -18,8 +18,10 @@
 - State: `READY`
 - URL: https://agentic-hub-website-i57intsr7-ardindokhts-projects.vercel.app
 - 7/7 deployed files returned HTTP 200: HTML, Guildhall CSS, adaptation CSS, product JS, Guildhall motion JS, Agentic Hub reveal JS and V5 SVG.
-- Static response checks passed: 12 sections, all section IDs, 19 capability rows, five Explorer buttons, dark default, theme toggle, filters, original loader and original motion source.
+- Static response checks passed: 12 sections, all section IDs, exact normalized text parity across all 12 V5 sections, 19 capability rows, five Explorer buttons, dark default, theme toggle, filters, original loader and original motion source.
 - Product JS, adapted Guildhall motion JS and reveal JS pass JavaScript syntax checks.
+- All internal navigation anchors resolve to an existing section or the top anchor.
+- Responsive rules for 991px, 767px and 479px are present in the adaptation layer; the original Guildhall CSS is retained unchanged.
 - Product interaction logic was exercised with a DOM mock: theme toggle changed `body.light`; Foundation/Pilot/Future filters and search changed capability visibility; Product comparison switched the Explorer chat. This is a logic-level test, not a real browser click-through.
 
 ## Original V5 / Production protection
