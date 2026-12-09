@@ -1,0 +1,12 @@
+{
+  "project": "agentic-hub-website",
+  "id": "dpl_8xn5omiZaNreMBBmm25i8crEhZTz",
+  "url": "https://agentic-hub-website-cc2y7b7hm-ardindokhts-projects.vercel.app",
+  "created": "2026-12-08T09:52:02.060Z",
+  "target": "production",
+  "state": "READY",
+  "files": [
+    "src/index.html"
+  ],
+  "sourceHttpPath": "src/index.html"
+}
