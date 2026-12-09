@@ -39,6 +39,7 @@
         '<p class="disclaimer">Conceptual simulation with fictional sample data. No live map, inventory, provider, payment or ordering integration is connected.</p>'
       ].join("");
     };
+    renderChat(samples.coffee);
     document.querySelectorAll("[data-demo]").forEach(button => button.addEventListener("click", () => {
       document.querySelectorAll("[data-demo]").forEach(item => {
         const active = item === button;
