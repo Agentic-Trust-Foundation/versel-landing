@@ -86,7 +86,7 @@
     if(next==="no") {
       showStatus("Optional measurement is off. This visit's quiz answers remain private.");
       // Already loaded scripts cannot safely be unloaded. Reload to end their session.
-      if(prior==="yes" && (analyticsReady||speedReady))location.reload();
+      if(prior==="yes" && (analyticsReady||speedReady||telemetryLoading))location.reload();
     } else {
       showStatus("You opted in to optional anonymous measurement. Checking availability…");
       startAnalytics();
