@@ -56,3 +56,24 @@ Playwright Chromium on desktop **1365×900** and mobile **390×844**, including 
 3. Validate `items[]` vs `offers[]` vs `public_menu_matches.items[]` with that HTTP API. The adapter rejects unknown schemas.
 4. Retest live freshness, no-order guarantees, availability disclaimers and malformed data before enabling production connectivity.
 5. Keep payments disabled until separate Trust and independent Wallet authority are proven end-to-end.
+
+## Final responsive and performance lab checks
+
+After reordering the buttons to prioritize previously observed public data and fixing cancellation of an in-flight snapshot load, Playwright tests were repeated on **1365×900 desktop and 390×844 mobile**:
+- Both displayed five dated merchant-menu results as `PUBLIC MENU SNAPSHOT · OBSERVED EARLIER`.
+- Clicking "Check live search" returned `LIVE CONNECTION UNAVAILABLE` without any fictional substitution.
+- Explicit fictional mode displayed exactly two sample cards, and Reset hid all cards.
+- No uncaught JavaScript errors, broken anchor destinations or horizontal page overflow.
+- Desktop and mobile section screenshots visually reviewed.
+
+Lighthouse **lab scores** on Vercel Preview:
+| Lab audit | Desktop (provided connection) | Mobile (simulated throttling) |
+| --- | ---: | ---: |
+| Performance | 100/100 | 94/100 |
+| Accessibility | 100/100 | 100/100 |
+| LCP | 0.5 s | 2.5 s |
+| CLS | 0 | 0 |
+| TBT | 0 ms | 70 ms |
+
+These measurements are *not* Core Web Vitals field data. INP and true p75 performance require real visitors and consent-reviewed measurement.
+
