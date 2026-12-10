@@ -1,0 +1,55 @@
+/* Agentic Hub V5 - scoped connected-discovery component, preserving existing V4 design. */
+#connected-experience{scroll-margin-top:146px;padding:78px 0;background:radial-gradient(ellipse at 82% 18%,rgba(106,174,144,.12),transparent 54%),#0b1115;color:#e8f4ec}
+#connected-experience *{box-sizing:border-box}
+#connected-experience .cx-wrap{width:min(1200px,calc(100% - 48px));margin-inline:auto}
+#connected-experience .cx-heading{display:flex;align-items:end;justify-content:space-between;gap:26px;margin:0 0 30px}
+#connected-experience .cx-intro{max-width:455px;color:#b9d1c5;font-size:13px;line-height:1.75;margin:0}
+#connected-experience .cx-kicker{display:block;color:#abd8c1;font:10px/1.6 var(--mono,monospace);letter-spacing:.11em}
+#connected-experience h2{font:600 clamp(34px,4.6vw,60px)/1.07 var(--display,system-ui);letter-spacing:-.06em;margin:15px 0}
+#connected-experience .cx-board{border:1px solid rgba(154,205,173,.4);background:linear-gradient(135deg,#102024,#0c1619)}
+#connected-experience .cx-toolbar{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;padding:16px 21px;border-bottom:1px solid rgba(154,205,173,.37)}
+#connected-experience .cx-mode{color:#e2f5e8;border:1px solid #8cbba2;background:#214135;padding:7px 10px;font:10px/1.4 var(--mono,monospace);letter-spacing:.03em;max-width:100%}
+#connected-experience .cx-mode[data-kind="fictional_demo"]{border-color:#bca16f;color:#f2dec1;background:#382b1b}
+#connected-experience .cx-mode[data-kind="observed_snapshot"]{border-color:#98b3c9;color:#d4edf5;background:#1a303d}
+#connected-experience .cx-form{padding:21px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,.7fr);gap:12px}
+#connected-experience label{color:#cbdfd4;font-size:12px;line-height:1.6;display:block}
+#connected-experience label input{display:block;width:100%;margin-top:7px;background:#0d171a;color:#eaf8ed;border:1px solid #739b89;padding:13px 15px;font-size:14px;font-family:inherit;border-radius:0}
+#connected-experience input:focus-visible,#connected-experience button:focus-visible,#connected-experience a:focus-visible{outline:2px solid #d5f7df;outline-offset:3px}
+#connected-experience .cx-buttons{display:flex;flex-wrap:wrap;gap:9px;grid-column:1/-1}
+#connected-experience button{min-height:42px;border:1px solid #a9d8bd;padding:11px 15px;background:#b9dfc9;color:#10271e;cursor:pointer;font:500 11px/1.4 var(--mono,monospace);transition:background .2s,transform .2s}
+#connected-experience button:hover{background:#e2ffe9;transform:translateY(-2px)}
+#connected-experience button:disabled{opacity:.55;cursor:not-allowed;transform:none}
+#connected-experience .cx-buttons button:nth-child(2){background:#213d36;color:#e6faed}
+#connected-experience .cx-buttons button:nth-child(2):hover{background:#315447}
+#connected-experience .cx-buttons button:nth-child(3){background:#322c25;color:#efe0bf;border-color:#b2a57a}
+#connected-experience .cx-buttons button:nth-child(3):hover{background:#493f2d}
+#connected-experience .cx-buttons button:last-child{background:transparent;color:#d6e7dc;border-color:#739b89}
+#connected-experience .cx-count{margin:0 21px 12px;color:#9ebbad;font:10px var(--mono,monospace)}
+#connected-experience .cx-results{padding:0 21px 21px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+#connected-experience .cx-results[hidden],#connected-experience .cx-detail[hidden]{display:none}
+#connected-experience .cx-card{border:1px solid #4a7768;background:#18282a;padding:20px;display:flex;flex-direction:column;gap:7px;min-width:0}
+#connected-experience .cx-card h3{margin:10px 0 3px;font:600 19px/1.35 var(--display,system-ui);overflow-wrap:anywhere;letter-spacing:-.03em}
+#connected-experience .cx-card p{font-size:12px;line-height:1.65;color:#c3d6c9;margin:0;overflow-wrap:anywhere}
+#connected-experience .cx-card .cx-price{color:#d8f6df;font-weight:600;margin-top:auto;padding-top:11px}
+#connected-experience .cx-card .cx-freshness{color:#a7baac;font-size:10px;margin-bottom:12px}
+#connected-experience .cx-card-kicker{color:#b4d5c4;font:9px/1.6 var(--mono,monospace);letter-spacing:.06em}
+#connected-experience .cx-card .cx-review{width:100%;background:#213d36;color:#e2f7e9}
+#connected-experience .cx-detail{margin:0 21px 21px;padding:20px;background:#19372d;border:1px solid #91c6a9;scroll-margin-top:160px}
+#connected-experience .cx-detail h3{font:600 21px/1.3 var(--display,system-ui);margin:0 0 12px}
+#connected-experience .cx-detail p{color:#d4e5d7;font-size:13px;line-height:1.75;margin:8px 0}
+#connected-experience .cx-detail .cx-warning{color:#ffe8c9;padding-top:10px;border-top:1px solid #b8a17e80}
+#connected-experience .cx-detail a{color:#ccf6d8;display:inline-block;margin:12px 0;text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#connected-experience .cx-timeline{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;padding:20px 21px;border-top:1px solid #628e78}
+#connected-experience .cx-timeline span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:46px;color:#97b09f;border:1px solid #5b8674;font:10px/1.35 var(--mono,monospace);padding:10px}
+#connected-experience .cx-timeline span.is-active{background:#2c4c3b;border-color:#c5e8cc;color:#f0fff2}
+#connected-experience .cx-timeline span.is-locked{border-style:dashed;opacity:.72}
+#connected-experience .cx-message{font:12px/1.75 var(--display,system-ui);color:#c3d9cd;border-top:1px solid #628e78;margin:0;padding:16px 21px}
+#connected-experience .cx-disclaimer{font-size:11px;color:#a8c1ae;line-height:1.8;margin:0;padding:0 21px 22px}
+#connected-experience .cx-no-results{grid-column:1/-1;padding:20px;border:1px dashed #7da38a;background:#132522}
+#connected-experience .cx-controls{margin-top:21px;border:1px solid rgba(156,200,173,.32);background:#101f22;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;gap:14px}
+#connected-experience .cx-controls p{margin:0;color:#a8c2b1;font-size:11px;line-height:1.7}
+#connected-experience .cx-controls a{color:#d0f0d7;text-decoration:underline;text-underline-offset:4px;white-space:nowrap;font-size:11px}
+@media(max-width:850px){#connected-experience .cx-results{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){#connected-experience{padding:52px 0;scroll-margin-top:126px}#connected-experience .cx-wrap{width:calc(100% - 32px)}#connected-experience .cx-heading{display:block}#connected-experience .cx-intro{max-width:none}#connected-experience .cx-form,#connected-experience .cx-results{grid-template-columns:1fr;padding:16px}#connected-experience .cx-buttons button{width:100%}#connected-experience .cx-toolbar{padding:15px}#connected-experience .cx-count{margin:0 16px 14px}#connected-experience .cx-timeline{grid-template-columns:repeat(3,minmax(0,1fr));padding:15px}#connected-experience .cx-detail{margin:0 15px 15px;padding:16px}#connected-experience .cx-controls{display:block}#connected-experience .cx-controls a{display:block;margin-top:8px;white-space:normal}}
+@media(prefers-reduced-motion:reduce){#connected-experience *{transition:none!important;animation:none!important}}
+html.v4-motion-off #connected-experience *{transition:none!important;animation:none!important}
