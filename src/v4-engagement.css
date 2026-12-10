@@ -123,3 +123,14 @@ html{scroll-padding-top:145px!important}
 @media(prefers-reduced-motion:reduce){.v4-progress span,.v4-story-node,.v4-railnav a,.v4-audience-card{transition:none!important}}
 
 @media(max-width:800px){html{scroll-padding-top:128px!important}#quick-demo,#technical,#for-users,#for-providers,#for-developers{scroll-margin-top:128px}}
+
+/* Readability refinements after desktop/mobile visual QA */
+.navlinks a{font-size:10px;letter-spacing:.055em}
+.v4-railnav a{font-size:10px}
+.hero-copy>p{color:#c3d2cb;line-height:1.75}
+.v4-hero-action{font-size:10px;line-height:1.65}
+.v4-readerail .v4-railflag{font-size:10px}
+.v4-mini-main p,.v4-audience-card p,.v4-chapter p{line-height:1.8}
+@media(min-width:1051px){.navlinks{gap:clamp(13px,1.8vw,23px)}}
+@media(max-width:800px){.navlinks a{font-size:11px}}
+@media(max-width:520px){.v4-railnav a{font-size:9px}.hero-copy>p{font-size:15px}}
