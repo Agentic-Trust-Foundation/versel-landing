@@ -3,12 +3,12 @@
 (() => {
   "use strict";
   const scenarios = [
-    {key:"coffee", label:"Coffee", icon:"☕", title:"Go Coffee.", prompt:"Find an espresso near me.", discovery:"Compare nearby cafés, menus, hours and service conditions.", approval:"Review the options before any order.", target:"coffee"},
-    {key:"tickets", label:"Tickets", icon:"🎟️", title:"Go Tickets.", prompt:"Find two tickets for Friday.", discovery:"Discover ticket providers, dates, seat options and total prices.", approval:"You choose the event and confirm before booking.", target:""},
-    {key:"travel", label:"Travel", icon:"✈️", title:"Go Travel.", prompt:"Plan a weekend getaway.", discovery:"Bring travel, stay and activity options into one comparison.", approval:"Approve the itinerary and any reservations separately.", target:""},
-    {key:"shopping", label:"Shopping", icon:"🛍️", title:"Go Shopping.", prompt:"Compare products that match my needs.", discovery:"Gather structured prices, features, conditions and availability.", approval:"Review the product and cost before a purchase.", target:"product"},
-    {key:"services", label:"Services", icon:"🔧", title:"Go Services.", prompt:"Find a specialist to repair a leak.", discovery:"Discover providers, service areas, times and published terms.", approval:"Choose a provider before sending a request.", target:""},
-    {key:"beyond", label:"More", icon:"✨", title:"Go Beyond.", prompt:"I need to get something done.", discovery:"Translate intent into relevant participants and coordinated next steps.", approval:"You remain in control of consequential actions.", target:""}
+    {key:"coffee", label:"Coffee", icon:"☕", title:"Get coffee.", prompt:"Find an espresso near me.", discovery:"Compare nearby cafés, menus, hours and service conditions.", approval:"Review the options before any order.", target:"coffee"},
+    {key:"tickets", label:"Tickets", icon:"🎟️", title:"Get tickets.", prompt:"Find two tickets for Friday.", discovery:"Discover ticket providers, dates, seat options and total prices.", approval:"You choose the event and confirm before booking.", target:""},
+    {key:"travel", label:"Travel", icon:"✈️", title:"Plan a trip.", prompt:"Plan a weekend getaway.", discovery:"Bring travel, stay and activity options into one comparison.", approval:"Approve the itinerary and any reservations separately.", target:""},
+    {key:"shopping", label:"Shopping", icon:"🛍️", title:"Get the best fit.", prompt:"Compare products that match my needs.", discovery:"Gather structured prices, features, conditions and availability.", approval:"Review the product and cost before a purchase.", target:"product"},
+    {key:"services", label:"Services", icon:"🔧", title:"Find a specialist.", prompt:"Find a specialist to repair a leak.", discovery:"Discover providers, service areas, times and published terms.", approval:"Choose a provider before sending a request.", target:""},
+    {key:"beyond", label:"More", icon:"✨", title:"Get things done.", prompt:"I need to get something done.", discovery:"Translate intent into relevant participants and coordinated next steps.", approval:"You remain in control of consequential actions.", target:""}
   ];
   const byKey = Object.fromEntries(scenarios.map(s=>[s.key,s]));
   const buttons = Array.from(document.querySelectorAll("[data-go-tab]"));
@@ -28,7 +28,7 @@
     const s = scenarios[index];
     if (userTriggered) selectedByUser = true;
     word.classList.remove("is-switching");
-    word.textContent = s.label.toUpperCase();
+    word.textContent = s.title.toUpperCase();
     if (!reduced && !userTriggered) { void word.offsetWidth; word.classList.add("is-switching"); }
     title.textContent = s.title;
     p1.textContent = s.prompt;
