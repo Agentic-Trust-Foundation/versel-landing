@@ -1,3 +1,17 @@
+# Agentic Hub — Active V5 Connected Discovery
+
+**Current website:** https://agentic-hub-website.vercel.app/  
+**Active development:** [V5 Connected Discovery](https://github.com/Agentic-Trust-Foundation/versel-landing/tree/agentic-hub-v5-connected-discovery)  
+**Goal and integration boundaries:** [docs/CONNECTED_V5_GOAL.md](docs/CONNECTED_V5_GOAL.md) · [QA](docs/CONNECTED_V5_QA.md)
+
+**No Pain. All Gain.** The current product site explains the ecosystem and includes a read-only discovery module with clearly separated data modes: public observed snapshots, optional configured live catalog search, and fictional examples. **The public-menu items are not orderable, prices and availability are not live-confirmed, and payments/Wallet operations are not connected in this website.** A verified approved HTTP Hub search endpoint is still required for a live catalog connection.
+
+Protected predecessor: [V4 snapshot](https://github.com/Agentic-Trust-Foundation/versel-landing/tree/snapshot-agentic-hub-2026-12-10-v4-measurement).
+
+The historical archive below is retained for restoration. Its earlier "Canonical V5" reference describes an **archived design version**, not the active Connected Discovery milestone. The Lumen concept is not part of current execution.
+
+---
+
 # Agentic Hub — Archived Landing Page Versions
 
 این ریپازیتوری برای حفظ مستقل تمامی نسخه‌های قابل بازیابی **دو مسیر طراحی Agentic Hub** است. هر شناسهٔ deployment یک پوشهٔ ثابت دارد و هیچ نسخه‌ای جای نسخه دیگری را نمی‌گیرد.
