@@ -31,7 +31,7 @@ Hub `search_offers(query="espresso")` returned:
 - DOM text is assigned through `textContent`, URLs are HTTPS-only and opened with `rel=noopener noreferrer nofollow`.
 
 ## Read-only backend
-- `src/api/hub/offers.js` serves an optional GET endpoint.
+- `api/hub/offers.js` serves an optional GET endpoint.
 - **Disabled by default** without `HUB_SEARCH_ENDPOINT`.
 - `HUB_SEARCH_ENDPOINT` must be a reviewed HTTPS Hub HTTP search URL. The MCP connection in ChatGPT is **not** an HTTP API credential for the public website.
 - Optionally `HUB_SEARCH_ALLOWED_HOST` must match endpoint hostname; `HUB_SEARCH_READ_TOKEN` is a server-side **read-only** token.
@@ -46,15 +46,19 @@ Hub `search_offers(query="espresso")` returned:
 - Existing V1, V2, V3, V4 snapshot branches remain untouched.
 
 ## QA acceptance
-- [ ] Preview builds and frontend scripts load.
-- [ ] Public snapshot loads with real attributed records, clearly labeled as historical.
-- [ ] Search without approved upstream remains unavailable, never falsely live.
-- [ ] Fictional demo cannot be confused with real data.
-- [ ] Source URL opens safely and detail metadata is displayed.
+- [x] Preview builds and frontend scripts load.
+- [x] Public snapshot loads with 5 real attributed records, clearly labeled as historical.
+- [x] Search without approved upstream remains unavailable, never falsely live.
+- [x] Fictional demo is explicitly identified and shown only on request.
+- [x] Source URL opens safely and detail metadata is displayed.
 - [ ] Keyboard and mobile usability, reduced-motion and no XSS.
-- [ ] If API route is deployed, test GET 503 unconfigured and 405 non-GET before using for production.
+- [x] Project-root API route deployed: GET without upstream returns 503; missing query returns 400; POST returns 405.
 - [ ] Verify rights to any borrowed template imagery (separate unresolved V4 item).
 - [ ] Only promote after browser QA.
 
 ## Next goal
 V6 Provider Journey + Trust & Agent Wallet architecture: add real provider service menu review, consent gates, and separate owner-approved financial workflows only after contracted integrations are verified.
+
+## Verified deployment behavior
+The initial `src/api/hub/offers.js` path was not exposed as a serverless route (404) because this Vercel project publishes `src/` as static output. Moving the API to **repository-root** `api/hub/offers.js` exposed the route correctly. It is intentionally unconfigured and returns 503 JSON until an approved upstream endpoint is supplied.
+
