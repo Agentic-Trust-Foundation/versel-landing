@@ -205,7 +205,7 @@ document.getElementById('menuToggle')?.addEventListener('click',()=>{const n=doc
   const orb=document.querySelector(".run-track-orb");
   const activate=(progress)=>{
     const index=Math.min(cards.length-1,Math.floor(progress*cards.length));
-    cards.forEach((card,i)=>card.classList.toggle("is-active",i===index));window.agenticV2?.setRunStep(index,false);
+    if(window.agenticV2){window.agenticV2.setRunStep(index,false)}else{cards.forEach((card,i)=>card.classList.toggle("is-active",i===index))}
   };
   gsap.to(fill,{scaleX:1,ease:"none",scrollTrigger:{trigger:holder,start:"top 72%",end:"bottom 38%",scrub:.7,onUpdate:self=>activate(self.progress)}});
   gsap.to(orb,{left:"100%",ease:"none",scrollTrigger:{trigger:holder,start:"top 72%",end:"bottom 38%",scrub:.7}});
