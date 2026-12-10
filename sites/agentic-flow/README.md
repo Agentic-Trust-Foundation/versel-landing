@@ -7,3 +7,6 @@ Six explicit product introductions; continuous 20-chapter story. Visible scenes 
 
 ## v0.9
 Six distinct product stories: agent work allocation, interactive entity graph, evidence comparison, service discovery, owner approval, personal task planning. Compact product navigation, 20 retained chapters, reduced text. All examples remain simulations.
+
+## v0.10
+Data Intelligence visual experiment: technical light architecture canvas, database cylinders, source glyphs, schema tables, distinct source/warehouse/semantic boundaries, animated metadata links and report artifact. Separate searchable synthetic catalog. Other product sections and navigation unchanged.
