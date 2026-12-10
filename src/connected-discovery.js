@@ -81,10 +81,11 @@ function setLoading(loading){
 }
 function cancelInFlight(){if(activeController){activeController.abort();activeController=null}}
 async function loadSnapshot(){
- cancelInFlight();setLoading(true);step(0);
+ cancelInFlight();const c=new AbortController();activeController=c;
+ setLoading(true);step(0);
  mode.textContent="READING PUBLIC OBSERVATIONS";setStatus("Opening the recorded public-menu discovery snapshot…");
  try{
-   const r=await fetch("./catalog-snapshot.json",{cache:"no-store"});
+   const r=await fetch("./catalog-snapshot.json",{cache:"no-store",signal:c.signal});
    if(!r.ok)throw Error("snapshot_not_available");
    const body=await r.json();
    if(body.mode!=="observed_snapshot"||!Array.isArray(body.items))throw Error("invalid_snapshot");
@@ -96,8 +97,8 @@ async function loadSnapshot(){
    );
    render(filtered.slice(0,12),"observed_snapshot",body.snapshot_generated_at);
    if(!filtered.length)setStatus("No matches in this limited historical snapshot. Its recorded scope is espresso; try clearing the location or changing the query. It is not a live search.");
- }catch(e){results.hidden=true;mode.textContent="SNAPSHOT UNAVAILABLE";setStatus("The saved public-menu snapshot could not be loaded. No fictional data has been substituted.");}
- finally{setLoading(false);}
+ }catch(e){if(!c.signal.aborted){results.hidden=true;mode.textContent="SNAPSHOT UNAVAILABLE";setStatus("The saved public-menu snapshot could not be loaded. No fictional data has been substituted.");}}
+ finally{if(activeController===c){activeController=null;setLoading(false);}}
 }
 async function liveSearch(){
  const q=query.value.trim(),loc=location.value.trim();
