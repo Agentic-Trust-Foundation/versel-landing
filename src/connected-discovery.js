@@ -65,7 +65,7 @@ function render(items,kind,observedAt){
      p(detail,"Approval and receipt are NOT available in this read-only experience. No reservation, order, payment or wallet action has happened.","cx-warning");
      window.dispatchEvent(new CustomEvent("agentichub:provider-review",{detail:{
        mode:kind,record:{
-         title:limit(item.title||item.name,160),provider_name:limit(item.provider_name,160),
+         id:limit(item.id,128),title:limit(item.title||item.name,160),provider_name:limit(item.provider_name,160),
          address:limit(item.address,180),price_amount:item.price_amount,price_unit:limit(item.price_unit,32),
          price_display:limit(item.price_display,80),source_url:safeUrl(item.source_url),
          last_seen:item.last_seen||null,availability:limit(item.availability||"unknown",60),
@@ -132,15 +132,18 @@ async function liveSearch(){
       "A read-only Hub endpoint has not been configured for this website. The public snapshot is available separately.":
      "The Hub search connection is currently unavailable. No sample records were silently substituted.");
    render(body.items.slice(0,12),"connected_read_only",body.observed_at);
+   window.dispatchEvent(new CustomEvent("agentichub:v7-search-state",{detail:body}));
+   if(!body.items.length)setStatus("No matching published records from the connected source. No sample was substituted.");
  }catch(e){
+   if(activeController!==c)return;
    if(!c.signal.aborted){
      mode.textContent="LIVE CONNECTION UNAVAILABLE";setStatus(e.message||"Live read-only search is unavailable.");
    }else{mode.textContent="SEARCH STOPPED";setStatus("Search cancelled or timed out. No provider action was attempted.");}
- }finally{clearTimeout(timeout);if(activeController===c)activeController=null;setLoading(false);}
+ }finally{clearTimeout(timeout);if(activeController===c){activeController=null;setLoading(false);}}
 }
 form.addEventListener("submit",event=>{event.preventDefault();liveSearch()});
 snapshotButton.addEventListener("click",loadSnapshot);
 demoButton.addEventListener("click",()=>{cancelInFlight();render(sample,"fictional_demo",null)});
-resetButton.addEventListener("click",()=>{cancelInFlight();window.dispatchEvent(new CustomEvent("agentichub:provider-clear"));results.replaceChildren();results.hidden=true;detail.hidden=true;count.textContent="";step(0);mode.dataset.kind="";mode.textContent="NO LIVE CONNECTION CONFIRMED";setStatus("Choose a read-only live search, a saved public snapshot or a fictional demo. They are never presented as the same thing.");});
+resetButton.addEventListener("click",()=>{cancelInFlight();setLoading(false);window.dispatchEvent(new CustomEvent("agentichub:provider-clear"));results.replaceChildren();results.hidden=true;detail.hidden=true;count.textContent="";step(0);mode.dataset.kind="";mode.textContent="NO LIVE CONNECTION CONFIRMED";setStatus("Choose a read-only live search, a saved public snapshot or a fictional demo. They are never presented as the same thing.");});
 mode.textContent="NO LIVE CONNECTION CONFIRMED";step(0);
 })();
