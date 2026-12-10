@@ -67,7 +67,7 @@
     }
     let phraseIndex = 0;
     window.setInterval(()=>{
-      if (!visible || document.hidden || selectedByUser) return;
+      if (!visible || document.hidden || selectedByUser || document.documentElement.classList.contains("v4-motion-off")) return;
       phraseIndex = (phraseIndex+1)%scenarios.length;
       word.classList.remove("is-switching");
       word.textContent = scenarios[phraseIndex].title.toUpperCase();
