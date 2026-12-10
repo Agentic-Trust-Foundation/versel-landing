@@ -130,13 +130,19 @@
   }
   if(chapters.length) {
     activateStory(0);
-    if("IntersectionObserver" in window){
-      const o=new IntersectionObserver(entries=>{
-        const active=entries.filter(e=>e.isIntersecting).sort((a,b)=>b.intersectionRatio-a.intersectionRatio)[0];
-        if(active)activateStory(Number(active.target.dataset.v4Chapter));
-      },{rootMargin:"-19% 0px -38% 0px",threshold:[0,.2,.4,.7]});
-      chapters.forEach(c=>o.observe(c));
-    }
+    let queued=false;
+    const updateStory=()=>{
+      queued=false;
+      const section=$("#story"),area=section?.getBoundingClientRect();
+      if(!area||area.bottom<90||area.top>window.innerHeight*0.9)return;
+      const threshold=window.innerHeight*0.62;
+      let index=0;
+      chapters.forEach((c,i)=>{if(c.getBoundingClientRect().top<=threshold)index=i});
+      activateStory(index);
+    };
+    window.addEventListener("scroll",()=>{if(!queued){queued=true;requestAnimationFrame(updateStory)}},{passive:true});
+    window.addEventListener("resize",updateStory,{passive:true});
+    updateStory();
   }
 
   // Audience pathways: no fake account/signup flows.
