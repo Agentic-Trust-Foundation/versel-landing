@@ -52,10 +52,10 @@ section{padding:96px 0;border-top:1px solid var(--line)}.head{display:flex;justi
 @media(max-width:600px){.run_stage-holder{padding:14px}.run-stage-grid{grid-template-columns:1fr 1fr;gap:8px}.run-stage-card{min-height:240px;padding:13px 11px}.run-stage-image,.run-stage-icon{height:88px}.run-stage-card h3{font-size:13px}.run-stage-card p{font-size:10px}.run-stage-foot{left:11px;right:11px;font-size:6px}.run-stage-top,.run-stage-bottom{font-size:7px}.run-stage-bottom{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){.run-stage-status i{animation:none}.run-stage-card,.run-stage-image img{transition:none}}
 
-</style><link rel="stylesheet" href="./v2.css"><link rel="stylesheet" href="./v3.css"><link rel="stylesheet" href="./v4-engagement.css"><link rel="stylesheet" href="./v5-measurement.css"><link rel="stylesheet" href="./connected-discovery.css"><script>(function(){try{if(localStorage.getItem("agentichub-motion-preference")==="off")document.documentElement.classList.add("v4-motion-off")}catch(e){}})()</script></head><body><div class="nav-shell"><nav class="wrap"><a class="brand" href="#top" aria-label="Agentic Hub home"><span class="mark">A<span>H</span></span><span>AGENTIC HUB</span></a><div class="navlinks" id="navlinks"><a href="#protocol">PROTOCOL</a><a href="#efficiency">EFFICIENCY</a><a href="#ecosystem">ECOSYSTEM</a><a href="#capabilities">CAPABILITIES</a><a href="#usecases">USE CASES</a><a href="#roadmap">ROADMAP</a></div><div class="nav-actions"><button class="btn theme-btn" id="theme" aria-label="Toggle color theme">◐</button><a class="btn primary" href="#audiences" data-v4-cta="header-routes">EXPLORE YOUR PATH <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button></div></nav></div><div class="v4-readerail" aria-label="Page reading guide"><div class="wrap v4-readrow">
+</style><link rel="stylesheet" href="./v2.css"><link rel="stylesheet" href="./v3.css"><link rel="stylesheet" href="./v4-engagement.css"><link rel="stylesheet" href="./v5-measurement.css"><link rel="stylesheet" href="./connected-discovery.css"><link rel="stylesheet" href="./v6-provider-trust.css"><script>(function(){try{if(localStorage.getItem("agentichub-motion-preference")==="off")document.documentElement.classList.add("v4-motion-off")}catch(e){}})()</script></head><body><div class="nav-shell"><nav class="wrap"><a class="brand" href="#top" aria-label="Agentic Hub home"><span class="mark">A<span>H</span></span><span>AGENTIC HUB</span></a><div class="navlinks" id="navlinks"><a href="#protocol">PROTOCOL</a><a href="#efficiency">EFFICIENCY</a><a href="#ecosystem">ECOSYSTEM</a><a href="#capabilities">CAPABILITIES</a><a href="#usecases">USE CASES</a><a href="#roadmap">ROADMAP</a></div><div class="nav-actions"><button class="btn theme-btn" id="theme" aria-label="Toggle color theme">◐</button><a class="btn primary" href="#audiences" data-v4-cta="header-routes">EXPLORE YOUR PATH <span>↗</span></a><button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button></div></nav></div><div class="v4-readerail" aria-label="Page reading guide"><div class="wrap v4-readrow">
 <span class="v4-railflag">YOUR JOURNEY</span>
 <nav class="v4-railnav" aria-label="Section shortcuts">
-<a href="#go-explore" data-v4-nav="go-explore">Examples</a><a href="#connected-experience" data-v4-nav="connected-experience">Published sources</a>
+<a href="#go-explore" data-v4-nav="go-explore">Examples</a><a href="#connected-experience" data-v4-nav="connected-experience">Published sources</a><a href="#provider-readiness" data-v4-nav="provider-readiness">Trust checks</a>
 <a href="#audiences" data-v4-nav="audiences">Your path</a>
 <a href="#story" data-v4-nav="story">How it works</a>
 <a href="#ecosystem" data-v4-nav="ecosystem">Ecosystem</a>
@@ -133,6 +133,51 @@ section{padding:96px 0;border-top:1px solid var(--line)}.head{display:flex;justi
 <p class="cx-message" role="status" aria-live="polite" data-cx-status>Choose a read-only live search, a saved public snapshot or a fictional demo. They are never presented as the same thing.</p>
 <p class="cx-disclaimer"><strong>Read-only by design:</strong> Neither this site nor this flow creates orders, makes reservations, transfers funds or accesses Agent Wallet. Source menu information may be stale; provider prices and availability are declarations, not live guarantees. A user must explicitly authorize consequential actions when those integrations are developed.</p></div>
 <div class="cx-controls"><p>Published discovery is not a marketplace checkout. The next level is a provider journey with verified availability, Trust decisions and Wallet approval boundaries.</p><a href="#evidence">See what's available vs planned ↗</a></div>
+</div></section><section id="provider-readiness" aria-labelledby="v6-title"><div class="v6-wrap">
+<div class="v6-head"><div><span class="v6-kicker">V6 · PROVIDER JOURNEY AND TRUST</span>
+<h2 id="v6-title">Discover is not<br>the same as order.</h2></div>
+<p class="v6-intro">Select a published item above, then inspect exactly which evidence is available. The next steps—identity verification, consent, Wallet approval and receipt—require separate verified integrations. No transaction is initiated here.</p></div>
+<div class="v6-grid">
+<article class="v6-review" aria-label="Selected provider evidence">
+<span class="v6-kicker">01 / CURRENT EVIDENCE</span>
+<span class="v6-selected" data-v6-source-kind>SELECT A PUBLISHED RECORD ABOVE</span>
+<h3 data-v6-name>No provider selected yet</h3>
+<p data-v6-context>Choose a record in Connected Discovery and select “Review published details”. This panel will explain what is known and what still prevents an order.</p>
+<dl class="v6-data">
+<dt>Provider</dt><dd data-v6-provider>No provider reviewed</dd>
+<dt>Published price</dt><dd data-v6-price>Not available</dd>
+<dt>Observed</dt><dd data-v6-observed>Not inspected</dd>
+<dt>Availability</dt><dd data-v6-availability>Unknown</dd>
+<dt>Eligibility</dt><dd data-v6-record-status>NOT VERIFIED FOR ORDERING</dd>
+</dl>
+<p class="v6-status" data-v6-status role="status" aria-live="polite">Read-only: no provider or payment authorization has been requested.</p>
+<div class="v6-footlinks">
+<a href="#connected-experience">Review published sources ↗</a>
+<a data-v6-source-link href="#" hidden>Open original source ↗</a>
+</div></article>
+<article class="v6-stages" aria-label="Provider Trust gate checklist">
+<span class="v6-kicker">02 / WHAT MUST BE VERIFIED?</span>
+<h3>Every consequential step has a gate.</h3>
+<div class="v6-gatelist">
+<div class="v6-gate" data-v6-gate><b>01</b><div><strong>Published discovery</strong><span data-v6-gate-status>No source selected</span></div></div>
+<div class="v6-gate" data-v6-gate><b>02</b><div><strong>Provider identity, menu and live conditions</strong><span data-v6-gate-status>Not verified</span></div></div>
+<div class="v6-gate" data-v6-gate><b>03</b><div><strong>Human consent and scoped authority</strong><span data-v6-gate-status>Not requested</span></div></div>
+<div class="v6-gate" data-v6-gate><b>04</b><div><strong>Independent Agent Wallet approval</strong><span data-v6-gate-status>Wallet not connected</span></div></div>
+<div class="v6-gate" data-v6-gate><b>05</b><div><strong>Verified outcome and receipt</strong><span data-v6-gate-status>No receipt</span></div></div>
+</div>
+<p class="v6-locked">ACTION BLOCKED — Public menu snapshots are not bookable or orderable. The Hub cannot infer permission, move funds, or claim successful settlement.</p>
+</article></div>
+<div class="v6-explainer"><span class="v6-kicker">03 / UNDERSTAND EACH RESPONSIBILITY</span>
+<div class="v6-views" role="group" aria-label="Explore provider, trust and wallet roles">
+<button type="button" data-v6-view="provider" aria-pressed="true">Provider</button>
+<button type="button" data-v6-view="trust" aria-pressed="false">Trust</button>
+<button type="button" data-v6-view="wallet" aria-pressed="false">Agent Wallet</button></div>
+<h3 data-v6-explanation-heading>Provider verification · read before taking action</h3>
+<p data-v6-explanation>A published name or menu is not evidence that a provider is onboarded, currently open, or willing to fulfill a request.</p>
+<details class="v6-technical"><summary>Technical deep dive: what a future verified transaction requires</summary>
+<p>1. A verified <code>provider_id</code>, <code>service_id</code> and current menu revision from an authorized service endpoint. 2. A user-selected item, explicit quantity and amount cap. 3. A stable request identifier and a signed merchant quote. 4. Owner confirmation in the independent Wallet. 5. Wallet status observation and signed posted proof before Hub completion. Each integration requires separate security and consent review.</p></details>
+<p class="v6-explain-note">This public website performs no checkout, reservation or payment preparation. V5 published records and fictional demos remain separate, with their original labels and source links.</p>
+</div>
 </div></section><section class="protocol-intro" id="protocol"><div class="wrap"><div class="section-topline"><span>AGENTIC HUB / THE PROTOCOL</span><span>AN OPEN CONNECTIVE LAYER</span></div><div class="protocol-grid"><div><div class="eyebrow">A NEW VALUE PARADIGM FOR SERVICES</div><h2>From scattered search<br>to <em>connected action.</em></h2></div><div class="protocol-copy"><p>Today, an agent has to navigate a fragmented web of maps, marketplaces, business sites and APIs. Agentic Hub gives that journey a shared layer for discovering who can help, understanding what they offer and coordinating what happens next.</p><a class="inline-link" href="#how">DISCOVER HOW IT WORKS <span>↗</span></a></div></div><div class="protocol-rail"><div><b>01</b><span>INTENT IN</span></div><div><b>02</b><span>STRUCTURED DISCOVERY</span></div><div><b>03</b><span>TRUSTED CONNECTION</span></div><div><b>04</b><span>HUMAN-LED ACTION</span></div></div></div></section><section id="audiences" class="v4-section"><div class="wrap">
 <div class="v4-intro"><div><div class="v4-kicker">THREE WAYS INTO THE NETWORK</div><h2>What would you<br>like to do?</h2></div>
 <p>Agentic Hub connects different participants. Choose the explanation that fits your role; start with the big picture, then open the details only when you need them.</p></div>
@@ -418,4 +463,4 @@ document.getElementById('menuToggle')?.addEventListener('click',()=>{const n=doc
   ScrollTrigger.refresh();
 })();
 
-</script><script defer src="./v2.js"></script><script defer src="./v3.js"></script><script defer src="./v4-engagement.js"></script><script defer src="./v5-measurement.js"></script><script defer src="./connected-discovery.js"></script></body></html>
+</script><script defer src="./v2.js"></script><script defer src="./v3.js"></script><script defer src="./v4-engagement.js"></script><script defer src="./v5-measurement.js"></script><script defer src="./connected-discovery.js"></script><script defer src="./v6-provider-trust.js"></script></body></html>
