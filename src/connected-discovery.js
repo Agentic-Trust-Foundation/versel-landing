@@ -33,6 +33,7 @@ function p(parent,text,cls){
 }
 function render(items,kind,observedAt){
  results.replaceChildren();results.hidden=false;detail.hidden=true;
+ window.dispatchEvent(new CustomEvent("agentichub:provider-clear"));
  mode.textContent=titleFor(kind);mode.dataset.kind=kind;
  count.textContent=items.length+" record"+(items.length===1?"":"s");
  const noOffer=items.every(item=>item.order_allowed!==true);
@@ -62,6 +63,17 @@ function render(items,kind,observedAt){
        if(url){const a=document.createElement("a");a.href=url;a.textContent="Open original published source ↗";a.target="_blank";a.rel="noopener noreferrer nofollow";a.referrerPolicy="no-referrer";detail.append(a)}
      }else p(detail,"This is fictional sample data for explaining the interface.","cx-detail-note");
      p(detail,"Approval and receipt are NOT available in this read-only experience. No reservation, order, payment or wallet action has happened.","cx-warning");
+     window.dispatchEvent(new CustomEvent("agentichub:provider-review",{detail:{
+       mode:kind,record:{
+         title:limit(item.title||item.name,160),provider_name:limit(item.provider_name,160),
+         address:limit(item.address,180),price_amount:item.price_amount,price_unit:limit(item.price_unit,32),
+         price_display:limit(item.price_display,80),source_url:safeUrl(item.source_url),
+         last_seen:item.last_seen||null,availability:limit(item.availability||"unknown",60),
+         discovery_only:true,order_allowed:false
+       }
+     }}));
+     const next=document.createElement("a");next.href="#provider-readiness";next.className="cx-trust-link";
+     next.textContent="Review provider and Trust readiness ↗";detail.append(next);
      detail.scrollIntoView({block:"nearest",behavior:window.matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"});
      window.dispatchEvent(new CustomEvent("agentichub:engagement",{detail:{name:"connected_record_reviewed",properties:{mode:kind}}}));
    });
@@ -81,6 +93,7 @@ function setLoading(loading){
 }
 function cancelInFlight(){if(activeController){activeController.abort();activeController=null}}
 async function loadSnapshot(){
+ window.dispatchEvent(new CustomEvent("agentichub:provider-clear"));
  cancelInFlight();const c=new AbortController();activeController=c;
  setLoading(true);step(0);
  mode.textContent="READING PUBLIC OBSERVATIONS";setStatus("Opening the recorded public-menu discovery snapshot…");
@@ -101,6 +114,7 @@ async function loadSnapshot(){
  finally{if(activeController===c){activeController=null;setLoading(false);}}
 }
 async function liveSearch(){
+ window.dispatchEvent(new CustomEvent("agentichub:provider-clear"));
  const q=query.value.trim(),loc=location.value.trim();
  if(q.length<2||q.length>160){query.focus();setStatus("Enter a search of 2–160 characters.");return;}
  if(loc.length>120){location.focus();setStatus("Location must be at most 120 characters.");return;}
@@ -127,6 +141,6 @@ async function liveSearch(){
 form.addEventListener("submit",event=>{event.preventDefault();liveSearch()});
 snapshotButton.addEventListener("click",loadSnapshot);
 demoButton.addEventListener("click",()=>{cancelInFlight();render(sample,"fictional_demo",null)});
-resetButton.addEventListener("click",()=>{cancelInFlight();results.replaceChildren();results.hidden=true;detail.hidden=true;count.textContent="";step(0);mode.dataset.kind="";mode.textContent="NO LIVE CONNECTION CONFIRMED";setStatus("Choose a read-only live search, a saved public snapshot or a fictional demo. They are never presented as the same thing.");});
+resetButton.addEventListener("click",()=>{cancelInFlight();window.dispatchEvent(new CustomEvent("agentichub:provider-clear"));results.replaceChildren();results.hidden=true;detail.hidden=true;count.textContent="";step(0);mode.dataset.kind="";mode.textContent="NO LIVE CONNECTION CONFIRMED";setStatus("Choose a read-only live search, a saved public snapshot or a fictional demo. They are never presented as the same thing.");});
 mode.textContent="NO LIVE CONNECTION CONFIRMED";step(0);
 })();
