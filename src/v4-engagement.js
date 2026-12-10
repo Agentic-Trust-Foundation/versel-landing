@@ -177,7 +177,7 @@
     const key=b.dataset.v4Case;
     const tab=$('[data-go-tab="'+key+'"]');
     tab?.click();
-    $("#go-explore")?.scrollIntoView({behavior:motionOff()?"instant":"smooth",block:"start"});
+    $("#go-explore")?.scrollIntoView({behavior:motionOff()?"auto":"smooth",block:"start"});
     note("use_case_selected",{scenario:key});
   }));
 
