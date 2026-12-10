@@ -1,0 +1,65 @@
+{
+  "ready": false,
+  "passed": 0,
+  "total": 11,
+  "project": "agentic-hub-website",
+  "releaseCommit": null,
+  "checks": [
+    {
+      "gate": "shared_repo_second_landing_identified",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v7_live_read_only_search_verified",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v8_real_provider_service_verified",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v9_actual_agent_interoperability_tested",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v10_independent_wallet_security_reviewed",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v10_real_financial_flow_only_with_owner_approval",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v11_mobile_desktop_e2e_security_passed",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v11_privacy_and_asset_rights_reviewed",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v11_field_metrics_or_approved_exception",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v12_exact_release_commit_and_project_confirmed",
+      "ready": false,
+      "evidence": null
+    },
+    {
+      "gate": "v12_production_release_authorized",
+      "ready": false,
+      "evidence": null
+    }
+  ],
+  "note": "All gates are unverified. Template cannot authorize a production release."
+}
