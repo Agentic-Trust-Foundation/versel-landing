@@ -1,0 +1,7 @@
+/* V12 read-only release readiness report. No user attestations accepted over HTTP. */
+const gates=["shared_repo_second_landing_identified","v7_live_read_only_search_verified","v8_real_provider_service_verified","v9_actual_agent_interoperability_tested","v10_independent_wallet_security_reviewed","v10_real_financial_flow_only_with_owner_approval","v11_mobile_desktop_e2e_security_passed","v11_privacy_and_asset_rights_reviewed","v11_field_metrics_or_approved_exception","v12_exact_release_commit_and_project_confirmed","v12_production_release_authorized"];
+export default function handler(req,res){
+ res.setHeader("Content-Type","application/json; charset=utf-8");res.setHeader("Cache-Control","no-store");res.setHeader("X-Content-Type-Options","nosniff");
+ if(req.method!=="GET"){res.setHeader("Allow","GET");return res.status(405).json({mode:"error",error:"method_not_allowed"})}
+ return res.status(200).json({status:"blocked",ready:false,passed:0,total:gates.length,project:"agentic-hub-website",scope:"preview-only",checks:gates.map(name=>({gate:name,ready:false,evidence:null})),note:"Development status only. No security attestations are stored here. This API never grants release or payment authority."});
+}
