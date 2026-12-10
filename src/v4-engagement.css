@@ -1,5 +1,8 @@
 
 /* Agentic Hub V3 Engagement — additive, accessible and mobile-first */
+html{scroll-padding-top:145px!important}
+#quick-demo,#technical,#for-users,#for-providers,#for-developers{scroll-margin-top:145px}
+
 :root{--v4-ink:#e7f4ee;--v4-muted:#b1c6be;--v4-accent:#a8dbc5;--v4-stroke:rgba(158,196,180,.34)}
 .v4-readerail{position:sticky;top:82px;z-index:25;background:rgba(9,17,20,.96);border-bottom:1px solid var(--v4-stroke);backdrop-filter:blur(14px);overflow:visible}
 .v4-readrow{display:flex;align-items:center;gap:14px;min-height:44px}
@@ -118,3 +121,5 @@
 @media(max-width:760px){.v4-readerail{top:72px}.v4-readrow{gap:6px}.v4-motionbutton{font-size:8px}.v4-section{padding:55px 0}.v4-intro{display:block}.v4-intro p{margin-top:12px}.v4-mini-grid,.v4-story-grid{grid-template-columns:1fr}.v4-mini-stages{grid-template-columns:repeat(5,minmax(0,1fr));border-right:0;border-bottom:1px solid var(--v4-stroke)}.v4-mini-stage{padding:12px 6px;font-size:9px;border-bottom:0;border-right:1px solid var(--v4-stroke);text-align:center}.v4-mini-stage b{display:block;margin:0 0 4px}.v4-mini-main{padding:18px;min-height:0}.v4-story-visual{position:relative;top:auto}.v4-chapter{min-height:140px;padding:17px}.v4-compare-body,.v4-dataflow{grid-template-columns:1fr}.v4-compare-result{min-height:0}}
 @media(max-width:520px){.v4-railnav a{font-size:8px;padding:11px 7px}.v4-readrow{min-height:40px}.v4-audiences,.v4-evidence,.v4-image-story,.v4-cta-routes,.v4-doc-grid{grid-template-columns:1fr}.v4-mini-stage{font-size:8px}.v4-mini-stage b{font-size:10px}.v4-audience-card{padding:20px}.v4-story-visual{padding:12px}.v4-chapter h3{font-size:20px}.v4-image-story img{aspect-ratio:16/8}.v4-usecase-spotlight strong{width:100%}}
 @media(prefers-reduced-motion:reduce){.v4-progress span,.v4-story-node,.v4-railnav a,.v4-audience-card{transition:none!important}}
+
+@media(max-width:800px){html{scroll-padding-top:128px!important}#quick-demo,#technical,#for-users,#for-providers,#for-developers{scroll-margin-top:128px}}
