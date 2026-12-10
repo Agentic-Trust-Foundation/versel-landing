@@ -1,0 +1,7 @@
+#provider-readiness .v8-provider-menu{border:1px solid #769e86;background:#122521;padding:20px;margin-top:22px}
+#provider-readiness .v8-provider-menu h3{margin:0 0 10px;font-size:21px}
+#provider-readiness .v8-provider-menu p{font-size:12px;line-height:1.75;color:#ccded0}
+#provider-readiness .v8-provider-menu button{border:1px solid #abd4ba;background:#b8e4c6;color:#10271d;padding:11px 16px;min-height:44px;cursor:pointer;font:11px var(--mono,monospace)}
+#provider-readiness .v8-provider-menu button:disabled{opacity:.52;cursor:not-allowed}
+#provider-readiness .v8-provider-menu button:focus-visible{outline:2px solid #e8fff0;outline-offset:3px}
+#provider-readiness .v8-provider-menu>div{border-top:1px solid #739a854a;margin-top:16px;padding-top:12px}
