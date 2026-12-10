@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "name": "Agentic Hub public read-only discovery",
+  "status": "integration_candidate_not_deployed",
+  "transport": "HTTP GET JSON",
+  "mcp_server": false,
+  "a2a_endpoint": false,
+  "capabilities": [
+    {
+      "name": "discover_published_services",
+      "method": "GET",
+      "path": "/api/hub/offers",
+      "parameters": [
+        "query",
+        "location",
+        "limit",
+        "offset"
+      ],
+      "availability": "requires_approved_upstream"
+    },
+    {
+      "name": "read_published_provider_menu",
+      "method": "GET",
+      "path": "/api/hub/provider-menu",
+      "parameters": [
+        "provider_id",
+        "service_id"
+      ],
+      "availability": "requires_approved_provider_menu_upstream"
+    }
+  ],
+  "rules": [
+    "No order, purchase, reservation, Wallet or payment APIs.",
+    "Do not infer availability from published data.",
+    "Source and freshness must be visible.",
+    "503 unconfigured means not a live integrated service.",
+    "This is not a deployed MCP or A2A server."
+  ]
+}
