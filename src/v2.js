@@ -15,7 +15,7 @@ const nodeButtons=$$(".v2-node-buttons button");
 const heroNodes=$$(".hero-visual .diagram-node");
 function selectHero(i){
  nodeButtons.forEach((b,j)=>b.setAttribute("aria-pressed",String(i===j)));
- heroNodes.forEach((n,j)=>n.classList.toggle("v2-selected",j===[0,1,3,2,3][i]));
+ heroNodes.forEach((n,j)=>n.classList.toggle("v2-selected",j===[0,1,3,-1,-1][i]));$(".hero-visual")?.classList.toggle("v2-focus-hub",i>2);
  const d=$("#v2-hero-description");if(d)d.textContent=heroDescriptions[i];
 }
 nodeButtons.forEach((b,i)=>b.addEventListener("click",()=>selectHero(i)));selectHero(0);
@@ -27,7 +27,7 @@ function setRunStep(i,fromUser=false){
  cards.forEach((c,j)=>{c.classList.toggle("is-active",j===active);c.setAttribute("aria-current",String(j===active?"step":"false"))});
  dots.forEach((d,j)=>{d.classList.toggle("is-active",j===active);d.setAttribute("r",j===active?"12":"8")});
  const caption=$("#v2-run-caption");if(caption)caption.textContent=stageNames[active]+" · Step "+(active+1)+" of 5";
- const fill=$(".run-track-fill");if(fill&&fromUser)fill.style.transform="scaleX("+((active+1)/5)+")";
+ const fill=$(".run-track-fill");if(fill&&fromUser)fill.style.transform="scaleX("+((active+1)/5)+")";const runPath=$(".v2-run-activepath");if(runPath)runPath.style.strokeDashoffset=String(628-628*active/4);
 }
 window.agenticV2={setRunStep:(i,fromUser)=>{if(!manual||fromUser)setRunStep(i,fromUser)},getRunStep:()=>active};
 cards.forEach((c,i)=>{c.tabIndex=0;c.setAttribute("role","button");c.setAttribute("aria-label","Inspect "+stageNames[i]);c.addEventListener("click",()=>setRunStep(i,true));c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setRunStep(i,true)}})});
