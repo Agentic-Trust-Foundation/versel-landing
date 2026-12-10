@@ -10,3 +10,10 @@ Six distinct product stories: agent work allocation, interactive entity graph, e
 
 ## v0.10
 Data Intelligence visual experiment: technical light architecture canvas, database cylinders, source glyphs, schema tables, distinct source/warehouse/semantic boundaries, animated metadata links and report artifact. Separate searchable synthetic catalog. Other product sections and navigation unchanged.
+
+## v0.11 visual audit and implementation
+- Checked all 20 section mappings; removed duplicate shared scenes for Workforce/Factory and Project/Evidence. Data architecture and data catalog remain separate.
+- Workforce = open semantic orchestration diagram, specialists as distinct circular glyphs and concrete work artifacts; Factory = actual local configuration controls, YAML and simulated test; Capabilities = schedule and permission matrix.
+- Project = delivery traceability timeline; Evidence Review = document comparison.
+- Replaced repeated generic feature grids with icon strips, boundary diagram, editorial steps and principles. Shell/navigation and 20 anchors preserved. All examples synthetic, no external operations.
+- Browser/visual QA still required; Vercel build is not interaction testing.
