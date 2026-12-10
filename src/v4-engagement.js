@@ -33,7 +33,7 @@
   if(motionToggle){motionToggle.textContent=motionOff()?"Enable motion":"Pause motion";motionToggle.setAttribute("aria-pressed",String(motionOff()));}
 
   // Early guided sample: no live data, no actual orders, and no payment processing.
-  const quick=$("#v4-quick-demo"), quickTitle=$("#v4-mini-title"), quickDesc=$("#v4-mini-desc"),
+  const quick=$("#quick-demo"), quickTitle=$("#v4-mini-title"), quickDesc=$("#v4-mini-desc"),
   quickChoices=$("#v4-mini-choices"), quickNext=$("#v4-mini-next"), quickPrev=$("#v4-mini-prev"),
   quickStatus=$("#v4-mini-status"), quickAnnounce=$("#v4-mini-announce");
   const miniCopy=[
