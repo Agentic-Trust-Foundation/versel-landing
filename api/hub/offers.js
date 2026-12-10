@@ -58,13 +58,18 @@ export default async function handler(req,res) {
     return json(res,400,{mode:"error",error:"invalid_limit"});
   const endpoint=process.env.HUB_SEARCH_ENDPOINT;
   if(!endpoint)return json(res,503,{mode:"unconfigured",items:[],error:"live_hub_endpoint_not_configured"});
+  // Fail closed until an operator explicitly pins the exact HTTPS upstream hostname.
+  const allowedHost=process.env.HUB_SEARCH_ALLOWED_HOST;
+  if(!allowedHost || !/^[a-z0-9][a-z0-9.-]{2,253}$/i.test(allowedHost) ||
+      !allowedHost.includes(".") || !isSafeHost(allowedHost))
+    return json(res,503,{mode:"unconfigured",items:[],error:"trusted_hub_host_not_configured"});
   let upstream;
   try {
     upstream=new URL(endpoint);
-    if(upstream.protocol!=="https:"||!isSafeHost(upstream.hostname)||upstream.username||upstream.password)
-      throw Error("unsafe_endpoint");
-    if(process.env.HUB_SEARCH_ALLOWED_HOST &&
-       upstream.hostname!==process.env.HUB_SEARCH_ALLOWED_HOST)throw Error("host_not_allowed");
+    if(upstream.protocol!=="https:"||!isSafeHost(upstream.hostname)||
+       upstream.hostname!==allowedHost.toLowerCase()||
+       upstream.username||upstream.password||upstream.port)
+      throw Error("untrusted_endpoint");
   } catch(e) {return json(res,503,{mode:"unconfigured",items:[],error:"invalid_upstream_configuration"});}
   upstream.searchParams.set("query",rawQuery.trim());
   upstream.searchParams.set("limit",String(parsedLimit));
