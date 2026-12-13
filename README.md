@@ -40,3 +40,7 @@
 Lumen اصلی توسط Vantle / MiddleSugar7000 و با مجوز MIT ارائه شده است: [source repository](https://github.com/MiddleSugar7000/lumen-saas-landing-page-template). حقوق و مجوز اصلی در هر snapshot Lumen حفظ شده‌اند.
 
 > این آرشیو استقرارهای قابل مشاهده و فایل‌های مرتبط با دو پروژه Vercel را در بر می‌گیرد. نسخه‌های محلی که هرگز deploy نشده‌اند نیاز به بازیابی از فایل یا مخزن اصلی دارند. این آرشیو به‌خودی‌خود انتشار آینده را به GitHub خودکار نمی‌کند.
+
+## Agentic Systems — سورس نسخه جاری
+
+[سورس کامل Agentic Systems Visual](sites/agentic-systems-visual/) از نسخه Production `0.18.7` در Vercel بازیابی و با چک‌سام فایل‌ها تأیید شده است. این پروژه مستقل از آرشیو تاریخی Agentic Hub است. هیچ کلید API یا پیام مشتری در مخزن ذخیره نشده است.

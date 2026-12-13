@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="20 6 204 204" role="img" aria-labelledby="title">
+  <title id="title">Agentic Hub — Balanced Square</title>
+  <g fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="butt" stroke-linejoin="miter">
+    <path d="M43 38V179H201V70H75"/>
+    <path d="M138 70V36H104"/>
+    <path d="M104 106V147M160 106V147"/>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+
+#app .as-contact-host{position:relative!important;display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;background:#1f2c3d!important;color:#fff!important;border:0!important;overflow:hidden!important;isolation:isolate}
+#app .as-contact-host>*:not(.as-contact){display:none!important}
+#app .as-contact-host::before,#app .as-contact-host::after{display:none!important}
+#app .as-contact{--as-ink:#152438;--as-muted:#607084;--as-accent:#365ec8;box-sizing:border-box;position:relative;display:block!important;background:#1f2c3d;color:#fff;padding:70px 32px 66px;overflow:hidden;text-align:start;font-family:inherit}
+#app .as-contact *{box-sizing:border-box}
+#app .as-contact::before{content:'';position:absolute;inset:0;background-image:linear-gradient(#c0d0e90c 1px,transparent 1px),linear-gradient(90deg,#c0d0e90c 1px,transparent 1px);background-size:45px 45px;mask-image:linear-gradient(115deg,#000 0%,transparent 72%);pointer-events:none}
+#app .as-contact::after{content:'';position:absolute;left:0;top:0;width:180px;height:4px;background:linear-gradient(90deg,#7096eb,#365ec8);pointer-events:none}
+#app .as-contact-shell{max-width:1090px;margin:auto;display:grid;grid-template-columns:1fr 1.12fr;gap:70px;align-items:center;position:relative;z-index:1}
+#app .as-contact-kicker{display:flex;gap:10px;align-items:center;font-size:11px;font-weight:700;color:#b9c7d9;letter-spacing:1.5px;direction:ltr;justify-content:flex-end}
+#app .as-contact-kicker::after{content:'';display:block;width:30px;height:1px;background:#7096eb}
+html[lang=en] #app .as-contact-kicker{justify-content:flex-start}
+#app .as-contact h2.as-contact-headline{font-size:clamp(34px,4vw,55px)!important;line-height:1.5!important;margin:20px 0 16px!important;font-weight:750!important;letter-spacing:-.03em;color:#fff;text-align:start}
+#app .as-contact-headline span{display:block;color:#a8c0f6}
+#app .as-contact-lead{font-size:15px;line-height:1.95;color:#c0ccdc;max-width:460px;margin:0 0 26px}
+#app .as-contact-lines{border-top:1px solid #ffffff27;padding-top:16px;display:grid;gap:9px}
+#app .as-mail-line{display:flex;align-items:center;gap:12px;padding:7px 0}
+#app .as-mail-icon{display:grid;place-items:center;background:#ffffff0b;border:1px solid #ffffff2a;border-radius:9px;width:40px;height:40px;flex:none;color:#b5c8f6}
+#app .as-mail-icon svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
+#app .as-mail-text{flex:1;min-width:0}
+#app .as-mail-text small{display:block;color:#b9c7d9;font-size:10px}
+#app .as-mail-text a{display:block;font:600 16px/1.5 Arial,sans-serif;direction:ltr;text-align:start;color:#fff;text-decoration:none}
+#app .as-mail-text a:hover{text-decoration:underline}
+#app .as-copy{border:1px solid #ffffff25;border-radius:6px;background:transparent;color:#bfcee2;padding:4px 8px;font-size:11px;cursor:pointer}
+#app .as-copy:hover{background:#ffffff12}
+#app .as-form-card{background:#fff!important;color:var(--as-ink)!important;border:1px solid #e6ecf5;border-radius:16px;padding:28px 30px 24px;box-shadow:0 16px 60px #101c2a38;margin:0;width:100%;min-width:0;display:block!important;text-align:start}
+#app .as-form-title{font-size:19px!important;font-weight:750;margin:0 0 3px;color:#152438!important;line-height:1.5}
+#app .as-form-sub{color:var(--as-muted)!important;font-size:12px!important;margin:0 0 18px;line-height:1.75}
+#app .as-form-label{display:block;font-size:12px;font-weight:650;margin-bottom:6px;color:#152438}
+#app .as-topics{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:18px}
+#app .as-topic{background:#f8fafc;color:#45576d;border:1px solid #dbe3ee;border-radius:7px;padding:6px 10px;font-size:11px;transition:background .15s;cursor:pointer;font-family:inherit;line-height:1.7}
+#app .as-topic[aria-pressed=true]{background:#eaf0ff;border-color:#8ba5ed;color:#244fb7;font-weight:700}
+#app .as-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#app .as-field{margin-bottom:13px;min-width:0}
+#app .as-control{box-sizing:border-box;width:100%;border:1px solid #d4dfeb;background:#fbfcfe!important;border-radius:7px;padding:10px 11px;color:#182a42!important;min-height:43px;outline:none;transition:border-color .15s;font-size:13px;font-family:inherit;line-height:1.5}
+#app .as-control:focus{border-color:#7096eb;background:white!important}
+#app .as-control::placeholder{color:#8a98ab}
+#app textarea.as-control{min-height:100px;resize:vertical;display:block}
+#app .as-send{display:flex;align-items:center;justify-content:space-between;gap:14px;border:0;width:100%;background:#365ec8!important;color:white!important;border-radius:7px;padding:11px 15px;font-weight:700;font-size:13px;cursor:pointer;font-family:inherit}
+#app .as-send:hover{background:#2b50b7!important}
+#app .as-send svg{width:18px;height:18px;stroke:white;stroke-width:2;fill:none}
+html[lang=fa] #app .as-send svg{transform:rotate(180deg)}
+#app .as-status{display:none;margin:12px 0 0;padding:10px 12px;border:1px solid #c9d8fa;background:#f0f4ff;border-radius:7px;color:#234dba;font-size:12px;line-height:1.7}
+#app .as-status.as-show{display:block}
+#app .as-contact-note{font-size:10px!important;color:#697a8d!important;line-height:1.7;margin:9px 0 0}
+#app .as-contact :is(button,input,textarea,a):focus-visible{outline:2px solid #7096eb;outline-offset:3px}
+#app footer a[href="mailto:info@agentichub.ir"]{direction:ltr;unicode-bidi:isolate}
+@media(max-width:850px){#app .as-contact-shell{gap:30px}#app .as-contact{padding:42px 25px}#app .as-form-card{padding:23px}#app .as-contact h2.as-contact-headline{font-size:34px!important}#app .as-mail-text a{font-size:14px}}
+@media(max-width:680px){#app .as-contact-shell{grid-template-columns:1fr;gap:28px}#app .as-contact{padding:34px 18px 30px}#app .as-contact h2.as-contact-headline{font-size:35px!important;line-height:1.45!important;margin:12px 0!important}#app .as-contact-lead{font-size:13px}#app .as-form-card{padding:20px 17px;border-radius:12px}#app .as-fields{grid-template-columns:1fr;gap:0}#app .as-form-sub{font-size:11px!important}#app .as-topics{gap:5px}#app .as-topic{font-size:10px}}

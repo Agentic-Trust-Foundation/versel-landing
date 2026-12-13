@@ -1,0 +1,3 @@
+import base from './vite.hub-link-left-base.js';
+import {defineConfig} from 'vite';
+export default defineConfig({...base,plugins:[...(base.plugins||[]),{name:'hub-link-left',transformIndexHtml(){return [{tag:'style',attrs:{id:'hub-link-left'},children:"#hub .eco-crosslink{justify-content:flex-end!important}html[dir=\"rtl\"] #hub .eco-crosslink{justify-content:flex-end!important}html:not([dir=\"rtl\"]) #hub .eco-crosslink{justify-content:flex-start!important}#hub .eco-crosslink>a{margin-inline:0!important}",injectTo:'head'}]}}]});

@@ -1,0 +1,4 @@
+import fs from 'node:fs';import {execFileSync} from 'node:child_process';import zlib from 'node:zlib';import {pipeline} from 'node:stream/promises';
+const bin='node_modules/@sparticuz/chromium/bin';console.log('[chromium-env] '+fs.readdirSync(bin).join(','));
+for(const name of ['al2023','al2']){const f=bin+'/'+name+'.tar.br';if(fs.existsSync(f)){const dir='/tmp/'+name;fs.mkdirSync(dir,{recursive:true});const tar='/tmp/'+name+'.tar';await pipeline(fs.createReadStream(f),zlib.createBrotliDecompress(),fs.createWriteStream(tar));execFileSync('tar',['-xf',tar,'-C',dir]);console.log('[chromium-env] unpacked '+name+' '+fs.readdirSync(dir).join(','));}}
+process.env.AWS_EXECUTION_ENV='AWS_Lambda_nodejs22.x';process.env.LD_LIBRARY_PATH=['/tmp/al2023/lib','/tmp/al2/lib','/tmp/al2023','/tmp/al2',process.env.LD_LIBRARY_PATH||''].join(':');await import('./browser-smoke.mjs');

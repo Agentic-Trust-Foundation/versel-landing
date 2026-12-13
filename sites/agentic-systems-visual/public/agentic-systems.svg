@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 204 204" role="img"><title>AgenticSystems logo concept 03</title><defs><clipPath id="rear-03" clipPathUnits="userSpaceOnUse"><path d="M0 0H204V204H0Z M57 60H183V181H57Z" clip-rule="evenodd"/></clipPath></defs>
+        <path d="M27 28H146V145H27Z" fill="none" stroke="#7096EB" stroke-width="15" stroke-linecap="square" stroke-linejoin="miter" clip-path="url(#rear-03)"/>
+        <g fill="none" stroke="#365EC8" stroke-width="17" stroke-linecap="square" stroke-linejoin="miter">
+          <path d="M57 60H183V181H57Z"/><path d="M95 104V141M145 104V141"/>
+        </g></svg>

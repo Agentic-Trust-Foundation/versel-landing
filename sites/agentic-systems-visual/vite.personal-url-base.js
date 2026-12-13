@@ -1,0 +1,3 @@
+import base from './vite.hub-official-url-base.js';
+import {defineConfig} from 'vite';
+export default defineConfig({...base,plugins:(base.plugins||[]).map(p=>p.name==='diverse-hub-and-cta-cleanup'?{...p,transformIndexHtml(...args){return p.transformIndexHtml.apply(this,args).map(tag=>tag.attrs?.id==='diverse-hub-source'?{...tag,children:tag.children.replace('https://agentic-hub-website.vercel.app/#connected-experience','https://agentichub.ir/hub')}:tag)}}:p)});

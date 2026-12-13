@@ -1,0 +1,16 @@
+import fs from 'node:fs';import assert from 'node:assert/strict';import {createHash} from 'node:crypto';
+const hash=x=>createHash('sha1').update(x).digest('hex');
+assert.equal(hash(fs.readFileSync('app.js')),'61e77efd19ecf25504f40f03681ad54f2511ba85');
+assert.equal(hash(fs.readFileSync('index.html')),'f34b6920739dbcc74a0d3279d47fe29d8d3a5afb');
+for(const [f,h] of [['agentic-systems.svg','aa4b5ee48b15673d783a233593cd99d5d67d0171'],['agentic-hub.svg','0273088116bb726a05b1fd911358566cf48f533f']])assert.equal(hash(fs.readFileSync('public/'+f)),h);
+let app=fs.readFileSync('app.js','utf8');
+const footer='<footer><span>◈ Agentic Systems</span>';
+assert(app.includes(footer));
+app=app.replace(footer,'<footer><span class="footer-brand-mark"><img src="/agentic-systems.svg" width="26" height="26" alt="" aria-hidden="true"> Agentic Systems</span>');
+fs.writeFileSync('app.js',app);
+let html=fs.readFileSync('index.html','utf8');
+html=html.replace(/<link\b[^>]*rel=["'](?:shortcut )?icon["'][^>]*>/gi,'');
+const css='#app .brand>svg,#app .core-emblem>svg,#app .rail-overview>svg{background:url("/agentic-systems.svg") center/contain no-repeat}#app .brand>svg>*,#app .core-emblem>svg>*,#app .rail-overview>svg>*{visibility:hidden}#app .brand>svg{width:32px;height:32px}#app .rail-item[href="#hub"]>svg,#hub .section-head h2::before{background:currentColor;mask:url("/agentic-hub.svg") center/contain no-repeat;-webkit-mask:url("/agentic-hub.svg") center/contain no-repeat}#app .rail-item[href="#hub"]>svg>*{visibility:hidden}#hub .section-head h2::before{content:"";display:inline-block;width:1em;height:1em;vertical-align:-.13em;margin-inline-end:.28em}.footer-brand-mark{display:inline-flex;align-items:center;gap:.32rem}.footer-brand-mark img{width:26px;height:26px;flex-shrink:0}@media(max-width:650px){#app .brand>svg{width:26px;height:26px}}';
+html=html.replace('</head>','<link rel="icon" type="image/svg+xml" href="/agentic-systems.svg"><style id="isolated-brand-assets">'+css+'</style></head>');
+fs.writeFileSync('index.html',html);
+console.log('[logo-patch] exact original assets verified; original icon function untouched; CSS-only brand replacement and static footer image.');

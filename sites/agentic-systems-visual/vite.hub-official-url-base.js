@@ -1,0 +1,3 @@
+import base from './vite.hub-source-removal-base.js';
+import {defineConfig} from 'vite';
+export default defineConfig({...base,plugins:[...(base.plugins||[]).map(p=>p.name==='diverse-hub-and-cta-cleanup'?{...p,transformIndexHtml(...args){const tags=p.transformIndexHtml.apply(this,args);return tags.map(tag=>tag.attrs?.id==='diverse-hub-source'?{...tag,children:tag.children.replace(/if\(!hub\.querySelector\('\.hub-observed-source'\)\)\{[\s\S]*?\}return true/,"return true")}:tag)}}:p),{name:'remove-hub-source-note',transformIndexHtml(){return [{tag:'style',attrs:{id:'remove-hub-source-note'},children:'#hub .hub-observed-source{display:none!important}',injectTo:'head'}]}}]});

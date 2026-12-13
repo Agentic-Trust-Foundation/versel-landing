@@ -1,0 +1,3 @@
+import base from './vite.personal-link-cleanup-base.js';
+import {defineConfig} from 'vite';
+export default defineConfig({...base,plugins:[...(base.plugins||[]),{name:'personal-link-cleanup',transformIndexHtml(){return [{tag:'script',attrs:{id:'personal-link-cleanup'},children:"(()=>{const app=document.getElementById('app');if(!app)return;function setup(){const row=app.querySelector('#personal .eco-crosslink');if(!row)return false;row.querySelectorAll('a[href=\"#hub\"],a[href=\"#wallet\"]').forEach(a=>a.remove());return true}if(!setup()){const o=new MutationObserver(()=>{if(setup())o.disconnect()});o.observe(app,{childList:true,subtree:true})}})();",injectTo:'body'}]}}]});
